@@ -1,0 +1,4189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Dr. Firdous Ahmad War — MDS Orthodontist | Bemina, Srinagar</title>
+  <meta name="description" content="Specialist Orthodontics, Braces, Clear Aligners and Jaw Correction by Dr. Firdous Ahmad War (MDS Orthodontist, 10+ Years), Consultant at Sheikh Ul Alam Hospital, Bemina, Srinagar." />
+  <meta name="theme-color" content="#080707" />
+
+  <!-- Display & UI Typography: Anta (Rounded Futuristic Display, weight 400) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anta&display=swap" rel="stylesheet" />
+
+  <style>
+    /* =========================================================================
+       SYNTHORA MUTED EMBER THEME DESIGN TOKENS
+       Calm charcoal-obsidian canvas · Muted terracotta glass · Brushed bronze
+       Tuned for low-glare comfort, crisp legibility, and tactile depth
+    ========================================================================= */
+    :root {
+      --bg: #080707;
+      --bg-elevated: rgba(18, 13, 11, 0.80);
+      --text: #ece6de;
+      --text-soft: rgba(236, 230, 222, 0.78);
+      --text-muted: rgba(236, 230, 222, 0.52);
+      --btn-dark-text: #14100e;
+
+      --glass-badge: rgba(168, 74, 61, 0.14);
+      --glass-btn: rgba(184, 114, 86, 0.15);
+      --glass-btn-hover: rgba(184, 114, 86, 0.25);
+      --glass-card: rgba(168, 86, 62, 0.055);
+      --glass-card-hover: rgba(168, 86, 62, 0.105);
+
+      --line: rgba(184, 114, 86, 0.16);
+      --line-strong: rgba(184, 114, 86, 0.34);
+
+      --sun: #c89d6b;
+      --ember: #a85442;
+      --ember-soft: #c4846c;
+      --ember-deep: #4e2219;
+
+      /* Synthora 894×541 reference stage unit, safely clamped for all monitors */
+      --p: clamp(0.82px, min(100vw / 894, 100svh / 541), 1.56px);
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+      --font-display: 'Anta', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --wa-bg: rgba(42, 92, 66, 0.90);
+      --wa-hover: rgba(52, 114, 82, 0.96);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-display);
+      font-weight: 400;
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+      overflow-x: hidden;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-display);
+      font-weight: 400;
+      overflow-x: hidden;
+      min-height: 100svh;
+      line-height: 1.5;
+    }
+
+    a, button, input, textarea, select {
+      font-family: inherit;
+      font-weight: 400;
+      color: inherit;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Accessible keyboard focus ring */
+    a:focus-visible,
+    button:focus-visible,
+    [role="button"]:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--sun);
+      outline-offset: 2px;
+    }
+
+    /* Muted ember custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080707;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(184, 114, 86, 0.34);
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(184, 114, 86, 0.54);
+    }
+
+    /* Utility visibility */
+    .hidden { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* =========================================================================
+       SCROLL PROGRESS HAIRLINE
+    ========================================================================= */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background: linear-gradient(90deg, rgba(132, 60, 48, 0.65), var(--ember), var(--sun));
+      z-index: 80;
+      pointer-events: none;
+      box-shadow: 0 0 8px rgba(168, 84, 66, 0.38);
+      transition: width 0.08s linear;
+    }
+
+    /* =========================================================================
+       TOAST NOTIFICATION (Zero alert() / confirm() usage)
+    ========================================================================= */
+    #toast-container {
+      position: fixed;
+      top: 22px;
+      left: 50%;
+      transform: translate(-50%, -18px);
+      opacity: 0;
+      z-index: 90;
+      pointer-events: none;
+      transition: opacity 0.28s ease, transform 0.38s var(--ease-out);
+      max-width: calc(100vw - 32px);
+    }
+    #toast-container.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+    .toast-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: rgba(18, 13, 11, 0.95);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--line-strong);
+      color: var(--text);
+      font-size: 12.5px;
+      letter-spacing: 0.025em;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.62), 0 0 18px rgba(168, 84, 66, 0.14);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+    }
+    .toast-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--sun);
+      box-shadow: 0 0 7px rgba(200, 157, 107, 0.58);
+      flex-shrink: 0;
+    }
+
+    /* =========================================================================
+       TOP NAVIGATION (Pinned above hero · Transitions to ember glass on scroll)
+    ========================================================================= */
+    .site-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      transition: background-color 0.35s ease, border-color 0.35s ease, backdrop-filter 0.35s ease;
+      border-bottom: 1px solid transparent;
+    }
+    .site-nav.is-scrolled {
+      background: rgba(10, 8, 7, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom-color: rgba(184, 114, 86, 0.16);
+    }
+
+    .nav-inner {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: calc(16 * var(--p)) calc(32 * var(--p));
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: calc(16 * var(--p));
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: calc(9.5 * var(--p));
+      color: var(--text);
+      flex-shrink: 0;
+      transition: opacity 0.25s ease;
+    }
+    .brand-link:hover {
+      opacity: 0.9;
+    }
+
+    /* Round soft ivory logo mark with four-point sparkle cut-out */
+    .brand-mark {
+      width: calc(27 * var(--p));
+      height: calc(27 * var(--p));
+      min-width: 28px;
+      min-height: 28px;
+      border-radius: 999px;
+      background: #e6dfd7;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(168, 84, 66, 0.16);
+      flex-shrink: 0;
+      transition: transform 0.4s var(--ease-out);
+    }
+    .brand-link:hover .brand-mark {
+      transform: rotate(18deg) scale(1.04);
+    }
+    .brand-mark svg {
+      width: 62%;
+      height: 62%;
+      display: block;
+    }
+
+    .brand-name {
+      font-size: calc(19.5 * var(--p));
+      letter-spacing: -0.015em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: calc(24 * var(--p));
+      font-size: calc(10.7 * var(--p));
+      letter-spacing: 0.03em;
+      color: rgba(236, 230, 222, 0.78);
+    }
+    .nav-links a {
+      position: relative;
+      padding: 4px 2px;
+      transition: color 0.25s ease;
+      white-space: nowrap;
+    }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 1px;
+      background: var(--ember);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform 0.32s var(--ease-out);
+      box-shadow: 0 0 6px rgba(168, 84, 66, 0.45);
+    }
+    .nav-links a:hover,
+    .nav-links a.is-active {
+      color: var(--text);
+    }
+    .nav-links a:hover::after,
+    .nav-links a.is-active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-login {
+      display: inline-flex;
+      align-items: center;
+      gap: calc(7 * var(--p));
+      font-size: calc(10.7 * var(--p));
+      letter-spacing: 0.03em;
+      color: var(--text);
+      padding: calc(6.5 * var(--p)) calc(13 * var(--p));
+      border-radius: 999px;
+      border: 1px solid rgba(236, 230, 222, 0.16);
+      background: rgba(236, 230, 222, 0.04);
+      transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.22s var(--ease-out);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .nav-login:hover {
+      background: var(--glass-badge);
+      border-color: var(--line-strong);
+      box-shadow: 0 0 14px rgba(168, 84, 66, 0.16);
+      transform: translateY(-1px);
+    }
+    .nav-login svg {
+      width: calc(12.5 * var(--p));
+      height: calc(12.5 * var(--p));
+      min-width: 14px;
+      min-height: 14px;
+    }
+
+    /* Mobile glass burger button */
+    .mobile-burger {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      background: var(--glass-badge);
+      border: 1px solid rgba(184, 114, 86, 0.28);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      align-items: center;
+      justify-content: center;
+      color: var(--text);
+      transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.22s var(--ease-out);
+      flex-shrink: 0;
+    }
+    .mobile-burger:hover {
+      background: var(--glass-btn);
+      border-color: var(--line-strong);
+    }
+    .mobile-burger:active {
+      transform: scale(0.95);
+    }
+
+    /* Dark muted ember glass dropdown menu */
+    .mobile-menu {
+      position: fixed;
+      top: 74px;
+      left: 14px;
+      right: 14px;
+      z-index: 59;
+      padding: 16px;
+      border-radius: 22px;
+      background: rgba(14, 11, 10, 0.95);
+      backdrop-filter: blur(26px);
+      -webkit-backdrop-filter: blur(26px);
+      border: 1px solid rgba(184, 114, 86, 0.24);
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.84), 0 0 28px rgba(120, 52, 36, 0.14);
+      opacity: 0;
+      transform: translateY(-10px) scale(0.98);
+      pointer-events: none;
+      transition: opacity 0.26s ease, transform 0.34s var(--ease-out);
+    }
+    .mobile-menu.is-open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    .mobile-menu-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 14px;
+      border-radius: 12px;
+      font-size: 15px;
+      letter-spacing: 0.02em;
+      color: rgba(236, 230, 222, 0.88);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .mobile-menu-link:hover,
+    .mobile-menu-link:active {
+      background: rgba(168, 74, 61, 0.14);
+      color: var(--text);
+    }
+    .mobile-menu-divider {
+      height: 1px;
+      background: rgba(184, 114, 86, 0.16);
+      margin: 8px 0 12px;
+    }
+    .mobile-menu-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* =========================================================================
+       HERO STAGE — 894×541 reference stage scaled by --p
+       WebGL ParticleRays + muted solar ring plate & video pinned to bottom
+    ========================================================================= */
+    .hero-stage {
+      position: relative;
+      width: 100%;
+      min-height: max(600px, 100svh);
+      background: var(--bg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Muted floor gradient under the glow */
+    .hero-floor-gradient {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background: linear-gradient(
+        to top,
+        rgba(128, 56, 38, 0.38) 0%,
+        rgba(92, 38, 26, 0.25) 14%,
+        rgba(46, 20, 14, 0.12) 30%,
+        rgba(8, 7, 7, 0) 60%
+      );
+    }
+
+    /* Pinned solar ring glow container (906×515p exact proportion, softly dimmed) */
+    .hero-glow-wrap {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(906 * var(--p));
+      height: calc(515 * var(--p));
+      max-width: 1650px;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 9%, black 91%, transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, black 9%, black 91%, transparent 100%);
+      mix-blend-mode: screen;
+    }
+
+    .hero-glow-plate,
+    .hero-glow-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      display: block;
+      filter: brightness(0.42) saturate(0.54) contrast(1.06);
+      opacity: 0.72;
+    }
+
+    .hero-glow-video {
+      opacity: 0;
+      transition: opacity 0.8s ease;
+    }
+    .hero-glow-video.is-ready {
+      opacity: 0.72;
+    }
+
+    /* Interactive WebGL ParticleRays overlay (transparent canvas, smooth blending) */
+    .particle-rays-layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      min-height: 600px;
+      z-index: 2;
+      pointer-events: none;
+      overflow: hidden;
+      mix-blend-mode: screen;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.96) 0%, rgba(0, 0, 0, 0.84) 68%, rgba(0, 0, 0, 0.14) 94%, transparent 100%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.96) 0%, rgba(0, 0, 0, 0.84) 68%, rgba(0, 0, 0, 0.14) 94%, transparent 100%);
+    }
+    .particle-rays-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Gentle bottom seam into the charcoal page below */
+    .hero-bottom-seam {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 130px;
+      z-index: 3;
+      pointer-events: none;
+      background: linear-gradient(
+        to bottom,
+        rgba(8, 7, 7, 0) 0%,
+        rgba(8, 7, 7, 0.38) 52%,
+        rgba(8, 7, 7, 0.90) 88%,
+        #080707 100%
+      );
+    }
+
+    /* Hero centered content floating cleanly above the solar ring */
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: calc(78 * var(--p)) 24px calc(114 * var(--p));
+      max-width: min(92vw, calc(760 * var(--p)));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Ember-Glass Badge */
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: calc(7.5 * var(--p));
+      padding: calc(4.2 * var(--p)) calc(11 * var(--p)) calc(4.2 * var(--p)) calc(4.5 * var(--p));
+      border-radius: 999px;
+      background: var(--glass-badge);
+      border: 1px solid rgba(184, 114, 86, 0.25);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      margin-bottom: calc(18 * var(--p));
+      font-size: calc(9.8 * var(--p));
+      letter-spacing: 0.03em;
+      color: rgba(236, 230, 222, 0.90);
+      white-space: nowrap;
+      will-change: clip-path, opacity;
+    }
+
+    .badge-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #e6dfd7;
+      color: var(--btn-dark-text);
+      border-radius: 999px;
+      padding: calc(2.4 * var(--p)) calc(8 * var(--p));
+      font-size: calc(8.4 * var(--p));
+      letter-spacing: 0.04em;
+      line-height: 1.25;
+    }
+
+    .sun-icon {
+      width: calc(12.5 * var(--p));
+      height: calc(12.5 * var(--p));
+      min-width: 13px;
+      min-height: 13px;
+      color: var(--sun);
+      flex-shrink: 0;
+    }
+
+    /* Headline: 38p on a 47p line with clip wipe */
+    .hero-title {
+      font-size: calc(38 * var(--p));
+      line-height: calc(47 * var(--p));
+      letter-spacing: -0.015em;
+      color: var(--text);
+      margin-bottom: calc(15 * var(--p));
+      text-shadow: 0 8px 34px rgba(0, 0, 0, 0.72);
+    }
+
+    .clip-line {
+      display: block;
+      overflow: hidden;
+      padding-bottom: 0.05em;
+    }
+    .clip-line > span {
+      display: block;
+      will-change: transform, opacity;
+    }
+
+    /* Subline: 10.7p */
+    .hero-subline {
+      font-size: calc(10.7 * var(--p));
+      line-height: 1.65;
+      letter-spacing: 0.02em;
+      color: rgba(236, 230, 222, 0.76);
+      max-width: calc(520 * var(--p));
+      margin-bottom: calc(24 * var(--p));
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+    }
+
+    /* Hero Dual Pill Buttons */
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: calc(11 * var(--p));
+      flex-wrap: wrap;
+    }
+
+    /* Primary Soft Ivory Pill — calm terracotta radiance on hover */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: calc(7 * var(--p));
+      background: #e6dfd7;
+      color: var(--btn-dark-text);
+      padding: calc(10.5 * var(--p)) calc(22 * var(--p));
+      border-radius: 999px;
+      font-size: calc(10.8 * var(--p));
+      letter-spacing: 0.02em;
+      border: 1px solid #e6dfd7;
+      transition: transform 0.25s var(--ease-out), box-shadow 0.35s ease, background-color 0.25s ease;
+      white-space: nowrap;
+    }
+    .btn-primary:hover {
+      background: #f2ece4;
+      transform: translateY(-1.5px);
+      box-shadow: 0 0 22px rgba(168, 84, 66, 0.34), 0 0 44px rgba(128, 56, 38, 0.18);
+    }
+    .btn-primary:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    /* Secondary Muted Ember-Glass Pill */
+    .btn-glass {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: calc(7 * var(--p));
+      background: var(--glass-btn);
+      color: var(--text);
+      padding: calc(10.5 * var(--p)) calc(20 * var(--p));
+      border-radius: 999px;
+      font-size: calc(10.8 * var(--p));
+      letter-spacing: 0.02em;
+      border: 1px solid rgba(184, 114, 86, 0.28);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: transform 0.25s var(--ease-out), background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      white-space: nowrap;
+    }
+    .btn-glass:hover {
+      background: var(--glass-btn-hover);
+      border-color: rgba(184, 114, 86, 0.48);
+      box-shadow: 0 0 18px rgba(168, 84, 66, 0.16);
+      transform: translateY(-1.5px);
+    }
+    .btn-glass:active {
+      transform: translateY(0) scale(0.98);
+    }
+    .btn-glass svg,
+    .btn-primary svg {
+      width: calc(13 * var(--p));
+      height: calc(13 * var(--p));
+      min-width: 14px;
+      min-height: 14px;
+      flex-shrink: 0;
+    }
+
+    /* Subtle Hero Bottom Live Status Pill */
+    .hero-meta-strip {
+      position: absolute;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: rgba(10, 8, 7, 0.68);
+      border: 1px solid rgba(184, 114, 86, 0.20);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      font-size: 11px;
+      letter-spacing: 0.055em;
+      color: rgba(236, 230, 222, 0.82);
+      white-space: nowrap;
+    }
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--sun);
+      box-shadow: 0 0 7px rgba(200, 157, 107, 0.52);
+      flex-shrink: 0;
+    }
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.25); opacity: 0.72; }
+    }
+    .live-dot.is-open {
+      background: #6aa884;
+      box-shadow: 0 0 8px rgba(106, 168, 132, 0.55);
+      animation: gentlePulse 2.8s ease-in-out infinite;
+    }
+
+    /* Standard Section Buttons */
+    .ui-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: #e6dfd7;
+      color: var(--btn-dark-text);
+      padding: 13px 26px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      letter-spacing: 0.025em;
+      border: 1px solid #e6dfd7;
+      transition: transform 0.25s var(--ease-out), box-shadow 0.35s ease, background-color 0.25s ease;
+      white-space: nowrap;
+    }
+    .ui-btn-primary:hover {
+      background: #f2ece4;
+      transform: translateY(-1.5px);
+      box-shadow: 0 0 20px rgba(168, 84, 66, 0.28), 0 0 40px rgba(128, 56, 38, 0.14);
+    }
+    .ui-btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .ui-btn-glass {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: var(--glass-btn);
+      color: var(--text);
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      letter-spacing: 0.025em;
+      border: 1px solid rgba(184, 114, 86, 0.26);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      transition: transform 0.25s var(--ease-out), background-color 0.28s ease, border-color 0.28s ease;
+      white-space: nowrap;
+    }
+    .ui-btn-glass:hover {
+      background: var(--glass-btn-hover);
+      border-color: rgba(184, 114, 86, 0.44);
+      transform: translateY(-1.5px);
+    }
+    .ui-btn-glass:active {
+      transform: scale(0.98);
+    }
+
+    .ui-btn-wa {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--wa-bg);
+      color: var(--text);
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      letter-spacing: 0.025em;
+      border: 1px solid rgba(104, 168, 130, 0.30);
+      backdrop-filter: blur(14px);
+      transition: transform 0.25s var(--ease-out), background-color 0.28s ease, box-shadow 0.3s ease;
+      white-space: nowrap;
+    }
+    .ui-btn-wa:hover {
+      background: var(--wa-hover);
+      box-shadow: 0 0 20px rgba(48, 128, 86, 0.22);
+      transform: translateY(-1.5px);
+    }
+    .ui-btn-wa:active {
+      transform: scale(0.98);
+    }
+
+    /* =========================================================================
+       DARK MUTED EMBER SECTION ARCHITECTURE
+    ========================================================================= */
+    .section {
+      position: relative;
+      padding: clamp(68px, 9.5vw, 120px) clamp(18px, 5vw, 48px);
+      background: var(--bg);
+      border-top: 1px solid rgba(184, 114, 86, 0.10);
+      overflow: hidden;
+    }
+
+    .section-ember::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(1100px, 140vw);
+      height: 360px;
+      background: radial-gradient(ellipse at 50% 0%, rgba(148, 66, 48, 0.10) 0%, rgba(78, 34, 24, 0.04) 45%, rgba(8, 7, 7, 0) 75%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 680px;
+      margin-bottom: clamp(38px, 5vw, 56px);
+    }
+
+    .section-header.center {
+      align-items: center;
+      text-align: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--glass-badge);
+      border: 1px solid rgba(184, 114, 86, 0.22);
+      font-size: 11px;
+      letter-spacing: 0.085em;
+      text-transform: uppercase;
+      color: #d7beb0;
+    }
+    .eyebrow-pill .sun-mini {
+      width: 11px;
+      height: 11px;
+      color: var(--sun);
+    }
+
+    .section-title {
+      font-size: clamp(1.95rem, 4.2vw, 3.25rem);
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+    .section-title .accent-gold {
+      color: var(--sun);
+    }
+    .section-title .accent-ember {
+      color: var(--ember-soft);
+    }
+
+    .section-lead {
+      font-size: clamp(0.92rem, 1.35vw, 1.03rem);
+      line-height: 1.66;
+      color: var(--text-soft);
+      letter-spacing: 0.01em;
+    }
+
+    /* Scroll reveal baseline */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.78s var(--ease-out), transform 0.78s var(--ease-out);
+      will-change: opacity, transform;
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================================
+       METRICS / TRUST RIBBON
+    ========================================================================= */
+    .metrics-bar {
+      position: relative;
+      z-index: 5;
+      background: var(--bg);
+      padding: 36px clamp(18px, 5vw, 48px) 24px;
+    }
+    .metrics-grid {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .metric-card {
+      padding: 22px 24px;
+      border-radius: 20px;
+      background: var(--glass-card);
+      border: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+      transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s var(--ease-out);
+    }
+    .metric-card:hover {
+      border-color: var(--line-strong);
+      background: var(--glass-card-hover);
+      transform: translateY(-2px);
+    }
+    .metric-value {
+      font-size: clamp(1.42rem, 2.5vw, 1.95rem);
+      color: var(--text);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+    .metric-value span {
+      color: var(--sun);
+    }
+    .metric-label {
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       TREATMENTS GRID (Interactive cursor-tracked ember glass)
+    ========================================================================= */
+    .treatments-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .glass-card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      background: rgba(18, 13, 11, 0.74);
+      border: 1px solid rgba(184, 114, 86, 0.16);
+      padding: clamp(24px, 3.1vw, 36px);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: inset 0 1px 0 rgba(236, 218, 204, 0.05);
+      transition: transform 0.35s var(--ease-out), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .glass-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), rgba(184, 108, 82, 0.11), transparent 65%);
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+    .glass-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(184, 114, 86, 0.36);
+      box-shadow: 0 22px 50px rgba(0, 0, 0, 0.58), 0 0 28px rgba(148, 66, 48, 0.09), inset 0 1px 0 rgba(236, 218, 204, 0.08);
+    }
+    .glass-card:hover::before {
+      opacity: 1;
+    }
+
+    .treatment-card {
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 246px;
+    }
+    .treatment-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .treatment-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--glass-badge);
+      border: 1px solid rgba(184, 114, 86, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sun);
+      flex-shrink: 0;
+      transition: transform 0.35s var(--ease-out), border-color 0.3s ease;
+    }
+    .treatment-card:hover .treatment-icon {
+      transform: scale(1.06);
+      border-color: rgba(200, 157, 107, 0.42);
+    }
+    .treatment-index {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      color: rgba(208, 170, 146, 0.72);
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(184, 114, 86, 0.16);
+    }
+    .treatment-card h3 {
+      font-size: clamp(1.35rem, 2vw, 1.68rem);
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .treatment-card p {
+      font-size: 13.8px;
+      line-height: 1.64;
+      color: var(--text-soft);
+    }
+    .treatment-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(184, 114, 86, 0.14);
+      font-size: 12.5px;
+      color: #d6baaa;
+      letter-spacing: 0.03em;
+    }
+    .treatment-arrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text);
+      transition: transform 0.3s var(--ease-out);
+      flex-shrink: 0;
+    }
+    .treatment-card:hover .treatment-arrow {
+      transform: translateX(4px);
+    }
+
+    /* Care Pathway Strip */
+    .pathway-grid {
+      margin-top: 26px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .pathway-step {
+      padding: 20px 22px;
+      border-radius: 18px;
+      background: rgba(236, 230, 222, 0.025);
+      border: 1px solid rgba(236, 230, 222, 0.085);
+      transition: border-color 0.3s ease, background-color 0.3s ease;
+    }
+    .pathway-step:hover {
+      border-color: rgba(184, 114, 86, 0.24);
+      background: rgba(168, 74, 61, 0.055);
+    }
+    .pathway-num {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--sun);
+      margin-bottom: 8px;
+    }
+    .pathway-title {
+      font-size: 15px;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .pathway-desc {
+      font-size: 12.5px;
+      line-height: 1.54;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       SPECIALIST PROFILE
+    ========================================================================= */
+    .specialist-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: clamp(28px, 4vw, 52px);
+      align-items: center;
+    }
+
+    .dossier-card {
+      padding: clamp(26px, 3vw, 38px);
+      border-radius: 26px;
+      background: linear-gradient(165deg, rgba(148, 66, 48, 0.12) 0%, rgba(18, 13, 11, 0.86) 58%, rgba(10, 8, 7, 0.96) 100%);
+      border: 1px solid rgba(184, 114, 86, 0.24);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(234, 212, 198, 0.10);
+    }
+    .dossier-avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 999px;
+      background: #e6dfd7;
+      color: var(--btn-dark-text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      box-shadow: 0 0 22px rgba(168, 84, 66, 0.22);
+    }
+    .dossier-avatar svg {
+      width: 34px;
+      height: 34px;
+    }
+    .dossier-name {
+      font-size: clamp(1.5rem, 2.3vw, 1.95rem);
+      color: var(--text);
+      line-height: 1.15;
+    }
+    .dossier-role {
+      font-size: 13px;
+      color: var(--sun);
+      margin-top: 6px;
+      letter-spacing: 0.03em;
+    }
+    .dossier-list {
+      margin-top: 26px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(184, 114, 86, 0.16);
+      display: grid;
+      gap: 16px;
+    }
+    .dossier-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      font-size: 13.5px;
+    }
+    .dossier-row dt {
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+    .dossier-row dd {
+      color: var(--text);
+      text-align: right;
+    }
+
+    .specialist-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .specialist-quote {
+      font-size: clamp(1.42rem, 2.8vw, 2.2rem);
+      line-height: 1.25;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .specialist-quote span {
+      color: var(--ember-soft);
+    }
+    .specialist-body {
+      font-size: 14.5px;
+      line-height: 1.72;
+      color: var(--text-soft);
+      display: grid;
+      gap: 14px;
+    }
+    .specialist-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 8px;
+    }
+
+    /* =========================================================================
+       3-STEP GLASS APPOINTMENT BOOKING SYSTEM (Dispatches to 9596636485)
+    ========================================================================= */
+    .booking-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+      border-radius: 28px;
+      overflow: hidden;
+      background: rgba(16, 12, 10, 0.88);
+      border: 1px solid rgba(184, 114, 86, 0.22);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.72), 0 0 40px rgba(148, 66, 48, 0.06), inset 0 1px 0 rgba(236, 218, 204, 0.06);
+    }
+
+    .booking-main {
+      padding: clamp(24px, 3.6vw, 44px);
+      border-right: 1px solid rgba(184, 114, 86, 0.14);
+    }
+
+    .booking-aside {
+      padding: clamp(24px, 3vw, 36px);
+      background: linear-gradient(180deg, rgba(148, 66, 48, 0.09) 0%, rgba(12, 9, 8, 0.86) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    /* Stepper */
+    .stepper {
+      margin-bottom: 30px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(184, 114, 86, 0.14);
+    }
+    .stepper-labels {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .step-indicator {
+      font-size: 12px;
+      letter-spacing: 0.055em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      transition: color 0.25s ease;
+      padding: 4px 2px;
+    }
+    .step-indicator:hover {
+      color: var(--text-soft);
+    }
+    .step-indicator.is-active {
+      color: var(--text);
+    }
+    .step-indicator.is-active span {
+      color: var(--sun);
+    }
+    .stepper-track {
+      height: 3px;
+      border-radius: 999px;
+      background: rgba(236, 230, 222, 0.10);
+      overflow: hidden;
+    }
+    .stepper-bar {
+      height: 100%;
+      width: 33.33%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--ember), var(--sun));
+      box-shadow: 0 0 8px rgba(168, 84, 66, 0.42);
+      transition: width 0.45s var(--ease-out);
+    }
+
+    /* Step panels */
+    @keyframes stepFadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .step-panel {
+      animation: stepFadeIn 0.36s var(--ease-out) forwards;
+    }
+    .step-title {
+      font-size: clamp(1.42rem, 2.2vw, 1.88rem);
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .step-sub {
+      font-size: 13.5px;
+      color: var(--text-soft);
+      margin-bottom: 24px;
+      line-height: 1.55;
+    }
+
+    .option-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .option-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .glass-option {
+      text-align: left;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: rgba(236, 230, 222, 0.032);
+      border: 1px solid rgba(184, 114, 86, 0.16);
+      color: var(--text);
+      transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.22s var(--ease-out), box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-height: 46px;
+    }
+    .glass-option:hover:not(:disabled) {
+      background: rgba(168, 74, 61, 0.12);
+      border-color: rgba(184, 114, 86, 0.34);
+      transform: translateY(-1px);
+    }
+    .glass-option.is-selected {
+      background: #e6dfd7;
+      border-color: #e6dfd7;
+      color: var(--btn-dark-text);
+      box-shadow: 0 0 18px rgba(168, 84, 66, 0.24);
+    }
+    .glass-option:disabled {
+      opacity: 0.34;
+      cursor: not-allowed;
+      text-decoration: line-through;
+    }
+    .glass-option .opt-title {
+      font-size: 14.2px;
+      line-height: 1.3;
+    }
+    .glass-option .opt-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+    .glass-option.is-selected .opt-meta {
+      color: rgba(20, 16, 14, 0.68);
+    }
+    .glass-option.center {
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      padding: 12px 10px;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: rgba(214, 184, 166, 0.78);
+      margin-bottom: 10px;
+    }
+
+    /* Date horizontal strip */
+    .date-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      margin-bottom: 24px;
+      scroll-snap-type: x proximity;
+    }
+    .date-btn {
+      flex-shrink: 0;
+      width: 78px;
+      padding: 13px 8px;
+      border-radius: 16px;
+      align-items: center;
+      text-align: center;
+      gap: 3px;
+      scroll-snap-align: start;
+    }
+    .date-btn .date-day {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .date-btn .date-num {
+      font-size: 22px;
+      line-height: 1.15;
+    }
+    .date-btn .date-month {
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .date-btn.is-selected .date-day,
+    .date-btn.is-selected .date-month {
+      color: rgba(20, 16, 14, 0.66);
+    }
+
+    /* Inputs */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .glass-input {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: rgba(236, 230, 222, 0.045);
+      border: 1px solid rgba(184, 114, 86, 0.22);
+      color: var(--text);
+      font-size: 15px;
+      transition: border-color 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .glass-input::placeholder {
+      color: rgba(236, 230, 222, 0.36);
+    }
+    .glass-input:focus {
+      outline: none;
+      border-color: var(--ember);
+      background: rgba(168, 74, 61, 0.08);
+      box-shadow: 0 0 0 3px rgba(168, 84, 66, 0.16);
+    }
+
+    .form-error {
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(148, 60, 44, 0.18);
+      border: 1px solid rgba(184, 96, 76, 0.42);
+      color: #f0d7cb;
+      font-size: 13px;
+      margin-bottom: 18px;
+      line-height: 1.45;
+    }
+
+    .slot-note {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 12px;
+      min-height: 18px;
+    }
+
+    .step-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 22px;
+      margin-top: 24px;
+      border-top: 1px solid rgba(184, 114, 86, 0.14);
+      flex-wrap: wrap;
+    }
+    .step-actions.end {
+      justify-content: flex-end;
+    }
+
+    /* Aside Live Summary */
+    .aside-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(184, 114, 86, 0.14);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .aside-header .gold {
+      color: var(--sun);
+    }
+    .summary-list {
+      display: grid;
+      gap: 20px;
+      margin-top: 22px;
+    }
+    .summary-item dt {
+      font-size: 10.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 5px;
+    }
+    .summary-item dd {
+      font-size: 14.5px;
+      color: var(--text);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .summary-item dd.sub {
+      font-size: 12.5px;
+      color: var(--text-soft);
+      margin-top: 2px;
+    }
+    .summary-item dd.ember {
+      color: var(--sun);
+    }
+    .aside-footer {
+      padding-top: 18px;
+      border-top: 1px solid rgba(184, 114, 86, 0.14);
+      display: grid;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+    .aside-footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--text-soft);
+    }
+    .aside-footer-row a {
+      color: var(--text);
+    }
+    .aside-footer-row a:hover {
+      color: var(--sun);
+    }
+
+    /* Confirmation Dossier */
+    .confirm-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(184, 114, 86, 0.16);
+      margin-bottom: 22px;
+    }
+    .confirm-ref {
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--glass-badge);
+      border: 1px solid rgba(184, 114, 86, 0.34);
+      font-size: 12px;
+      color: var(--sun);
+      flex-shrink: 0;
+    }
+    .ticket-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      padding: 22px;
+      border-radius: 18px;
+      background: rgba(236, 230, 222, 0.032);
+      border: 1px solid rgba(184, 114, 86, 0.18);
+      margin-bottom: 22px;
+    }
+    .ticket-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .ticket-actions .ui-btn-wa {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    /* =========================================================================
+       TESTIMONIALS
+    ========================================================================= */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .review-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+    }
+    .review-stars {
+      display: inline-flex;
+      gap: 4px;
+      color: var(--sun);
+      margin-bottom: 18px;
+    }
+    .review-stars svg {
+      width: 15px;
+      height: 15px;
+    }
+    .review-quote {
+      font-size: 14.8px;
+      line-height: 1.64;
+      color: rgba(236, 230, 222, 0.90);
+    }
+    .review-meta {
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding-top: 14px;
+      border-top: 1px solid rgba(184, 114, 86, 0.13);
+    }
+
+    /* =========================================================================
+       LOCATION & DARK MUTED EMBER HARMONIZED MAP
+    ========================================================================= */
+    .location-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+    .location-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .info-list {
+      display: grid;
+      border-top: 1px solid rgba(184, 114, 86, 0.14);
+    }
+    .info-item {
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(184, 114, 86, 0.14);
+    }
+    .info-item dt {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(210, 178, 158, 0.76);
+      margin-bottom: 7px;
+    }
+    .info-item dd {
+      font-size: 14.5px;
+      color: var(--text);
+      line-height: 1.58;
+    }
+    .info-item dd.muted {
+      color: var(--text-soft);
+      font-size: 13.5px;
+    }
+    .map-frame {
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid rgba(184, 114, 86, 0.22);
+      background: #0c0908;
+      min-height: 380px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.68);
+    }
+    .map-embed {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 380px;
+      border: 0;
+      filter: grayscale(100%) invert(94%) contrast(96%) sepia(18%) hue-rotate(342deg);
+      transition: filter 0.45s ease;
+    }
+    .map-frame:hover .map-embed {
+      filter: grayscale(25%) invert(90%) contrast(100%) sepia(10%);
+    }
+
+    /* =========================================================================
+       FAQ ACCORDION
+    ========================================================================= */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: grid;
+      gap: 12px;
+    }
+    .faq-item {
+      border-radius: 20px;
+      background: rgba(18, 13, 11, 0.72);
+      border: 1px solid rgba(184, 114, 86, 0.16);
+      padding: 0 24px;
+      transition: border-color 0.28s ease, background-color 0.28s ease;
+    }
+    .faq-item[data-open="true"] {
+      border-color: rgba(184, 114, 86, 0.34);
+      background: rgba(168, 74, 61, 0.08);
+    }
+    .faq-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      text-align: left;
+      padding: 20px 0;
+      font-size: clamp(0.98rem, 1.5vw, 1.14rem);
+      color: var(--text);
+      line-height: 1.38;
+    }
+    .faq-plus {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: rgba(184, 114, 86, 0.12);
+      border: 1px solid rgba(184, 114, 86, 0.24);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sun);
+      flex-shrink: 0;
+      font-size: 18px;
+      line-height: 1;
+      transition: transform 0.35s var(--ease-out), background-color 0.25s ease;
+    }
+    .faq-item[data-open="true"] .faq-plus {
+      transform: rotate(45deg);
+      background: rgba(184, 114, 86, 0.22);
+    }
+    .faq-body {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.42s var(--ease-out);
+    }
+    .faq-item[data-open="true"] .faq-body {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-answer {
+      padding: 0 0 22px;
+      font-size: 14px;
+      line-height: 1.66;
+      color: var(--text-soft);
+    }
+
+    /* =========================================================================
+       FOOTER
+    ========================================================================= */
+    .site-footer {
+      position: relative;
+      background: linear-gradient(to bottom, #080707 0%, rgba(78, 34, 24, 0.18) 72%, rgba(112, 48, 34, 0.22) 100%);
+      border-top: 1px solid rgba(184, 114, 86, 0.14);
+      padding: 58px clamp(18px, 5vw, 48px) 44px;
+    }
+    .footer-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .footer-top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 28px;
+      flex-wrap: wrap;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(184, 114, 86, 0.15);
+    }
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-size: 13px;
+      color: var(--text-soft);
+    }
+    .footer-links a {
+      transition: color 0.22s ease;
+    }
+    .footer-links a:hover {
+      color: var(--text);
+    }
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       MOBILE BOTTOM EMBER-GLASS DOCK
+    ========================================================================= */
+    .mobile-dock {
+      display: none;
+      position: fixed;
+      bottom: max(12px, env(safe-area-inset-bottom));
+      left: 14px;
+      right: 14px;
+      z-index: 55;
+      padding: 7px;
+      border-radius: 999px;
+      background: rgba(15, 11, 10, 0.92);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(184, 114, 86, 0.26);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.80), 0 0 22px rgba(148, 66, 48, 0.12);
+      gap: 8px;
+    }
+
+    /* =========================================================================
+       RESPONSIVE DESIGN — Tablets & Phones (Fluid clamp() typography)
+    ========================================================================= */
+    @media (max-width: 1024px) {
+      .metrics-grid,
+      .pathway-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .specialist-grid,
+      .location-grid,
+      .booking-shell {
+        grid-template-columns: 1fr;
+      }
+      .booking-main {
+        border-right: none;
+        border-bottom: 1px solid rgba(184, 114, 86, 0.14);
+      }
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-inner {
+        padding: 14px 18px;
+      }
+      .brand-mark {
+        width: 30px;
+        height: 30px;
+      }
+      .brand-name {
+        font-size: 17px;
+      }
+      .nav-links,
+      .nav-login {
+        display: none;
+      }
+      .mobile-burger {
+        display: inline-flex;
+      }
+
+      /* Switch hero to fluid clamp() scaling on phones and tablets */
+      .hero-glow-wrap {
+        width: min(175vw, 980px);
+        height: auto;
+        aspect-ratio: 906 / 515;
+      }
+      .hero-content {
+        max-width: 640px;
+        padding: 96px 20px 136px;
+      }
+      .hero-badge {
+        font-size: clamp(11px, 3vw, 12.5px);
+        padding: 5px 13px 5px 5px;
+        gap: 8px;
+        margin-bottom: 20px;
+      }
+      .badge-chip {
+        font-size: 10.5px;
+        padding: 3px 9px;
+      }
+      .hero-title {
+        font-size: clamp(2rem, 8.2vw, 3.35rem);
+        line-height: 1.12;
+        margin-bottom: 16px;
+      }
+      .hero-subline {
+        font-size: clamp(0.9rem, 3.4vw, 1.04rem);
+        max-width: 480px;
+        margin-bottom: 26px;
+      }
+      .hero-actions {
+        gap: 12px;
+      }
+      .btn-primary,
+      .btn-glass {
+        font-size: 14px;
+        padding: 13px 22px;
+        gap: 8px;
+      }
+      .btn-primary svg,
+      .btn-glass svg {
+        width: 15px;
+        height: 15px;
+      }
+      .hero-meta-strip {
+        bottom: 22px;
+        font-size: 11px;
+        padding: 6px 13px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .treatments-grid,
+      .option-grid-2,
+      .form-grid,
+      .ticket-grid {
+        grid-template-columns: 1fr;
+      }
+      .option-grid-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .metrics-grid {
+        gap: 10px;
+      }
+      .metric-card {
+        padding: 18px 16px;
+      }
+      .pathway-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions {
+        width: 100%;
+        flex-direction: column;
+      }
+      .hero-actions .btn-primary,
+      .hero-actions .btn-glass {
+        width: 100%;
+        max-width: 300px;
+      }
+      .confirm-head {
+        flex-direction: column;
+      }
+      .ticket-actions .ui-btn-wa,
+      .ticket-actions .ui-btn-glass {
+        width: 100%;
+        min-width: 0;
+      }
+      .dossier-row {
+        flex-direction: column;
+        gap: 3px;
+      }
+      .dossier-row dd {
+        text-align: left;
+      }
+      .mobile-dock {
+        display: grid;
+        grid-template-columns: 1fr 1.25fr;
+      }
+      .mobile-dock .ui-btn-glass,
+      .mobile-dock .ui-btn-primary {
+        padding: 12px 14px;
+        font-size: 13px;
+      }
+      .site-footer {
+        padding-bottom: 104px;
+      }
+      .map-frame,
+      .map-embed {
+        min-height: 300px;
+      }
+    }
+
+    /* Disable hover lifts on coarse touch pointers */
+    @media (hover: none) {
+      .glass-card:hover,
+      .metric-card:hover,
+      .btn-primary:hover,
+      .btn-glass:hover,
+      .ui-btn-primary:hover,
+      .ui-btn-glass:hover,
+      .ui-btn-wa:hover,
+      .glass-option:hover:not(:disabled) {
+        transform: none;
+      }
+    }
+
+    /* Respect reduced motion globally */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .live-dot.is-open {
+        animation: none !important;
+      }
+      .step-panel {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Scroll Progress Hairline -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Toast Notification Pill -->
+  <div id="toast-container" role="status" aria-live="polite">
+    <div class="toast-pill">
+      <span class="toast-dot"></span>
+      <span id="toast-message">Updated</span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       PINNED TOP NAVIGATION
+  ====================================================================== -->
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner">
+      <!-- Brand Mark: Round ivory circle with four-point sparkle cut-out -->
+      <a href="#start" class="brand-link" id="anim-nav-logo" aria-label="Dr. Firdous Ahmad War — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="#080707">
+            <path d="M12 1.8c.55 5.45 4.75 9.65 10.2 10.2-5.45.55-9.65 4.75-10.2 10.2-.55-5.45-4.75-9.65-10.2-10.2C7.25 11.45 11.45 7.25 12 1.8Z" />
+          </svg>
+        </span>
+        <span class="brand-name">Dr. Firdous</span>
+      </a>
+
+      <!-- Centered Desktop Links -->
+      <nav class="nav-links" id="anim-nav-links" aria-label="Primary navigation">
+        <a href="#start">Start</a>
+        <a href="#treatments">Treatments</a>
+        <a href="#specialist">Specialist</a>
+        <a href="#location">Location</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <!-- Right Action Pill -->
+      <a href="#booking" class="nav-login" id="anim-nav-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+        </svg>
+        <span>Book Visit</span>
+      </a>
+
+      <!-- Mobile Glass Burger -->
+      <button type="button" class="mobile-burger" id="mobile-burger-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg id="burger-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="burger-icon-close" class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Muted Ember Glass Dropdown Menu -->
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+    <a href="#start" class="mobile-menu-link"><span>Start</span><span>→</span></a>
+    <a href="#treatments" class="mobile-menu-link"><span>Treatments</span><span>→</span></a>
+    <a href="#specialist" class="mobile-menu-link"><span>Specialist</span><span>→</span></a>
+    <a href="#location" class="mobile-menu-link"><span>Location &amp; Map</span><span>→</span></a>
+    <a href="#faq" class="mobile-menu-link"><span>FAQ</span><span>→</span></a>
+    <div class="mobile-menu-divider"></div>
+    <div class="mobile-menu-actions">
+      <a href="tel:+919596636485" class="ui-btn-glass" style="padding:12px 14px; font-size:13px;">Call Desk</a>
+      <a href="#booking" class="ui-btn-primary" style="padding:12px 14px; font-size:13px;">Book Visit</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- =====================================================================
+         HERO STAGE — Synthora Solar Ring + Interactive WebGL ParticleRays
+    ====================================================================== -->
+    <section id="start" class="hero-stage" aria-label="Introduction">
+      <!-- Muted bottom floor gradient -->
+      <div class="hero-floor-gradient" aria-hidden="true"></div>
+
+      <!-- Exact Glow Plate + Looping Ring Motion Video (906×515p, softened) -->
+      <div class="hero-glow-wrap" aria-hidden="true">
+        <img
+          id="hero-glow-plate"
+          class="hero-glow-plate"
+          src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/7e2a7695-c32b-4179-9c90-cae865819272.jpg"
+          alt=""
+          width="1663"
+          height="940"
+          decoding="async"
+          fetchpriority="high"
+          onerror="this.style.display='none'"
+        />
+        <video
+          id="hero-glow-video"
+          class="hero-glow-video"
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/7e2a7695-c32b-4179-9c90-cae865819272.jpg"
+          tabindex="-1"
+        >
+          <source src="https://d2ol7oe51mr4n9.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/6ad9485f-ab40-444b-bd3c-40dcb9bd0e2f.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <!-- Interactive WebGL ParticleRays (16,500 soft particles · 12 rays · hover/tap ripple) -->
+      <div id="particle-rays-container" class="particle-rays-layer" aria-hidden="true">
+        <canvas id="particle-rays-canvas" class="particle-rays-canvas"></canvas>
+      </div>
+
+      <!-- Subtle bottom charcoal fade so scrolling into the rest of the page is seamless -->
+      <div class="hero-bottom-seam" aria-hidden="true"></div>
+
+      <!-- Centered Hero Content -->
+      <div class="hero-content">
+        <!-- Ember-Glass Badge with Soft Ivory Chip + Sun Icon -->
+        <div class="hero-badge" id="anim-badge">
+          <span class="badge-chip">MDS</span>
+          <span>10+ Years · Bemina, Srinagar</span>
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.6" />
+            <g stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M12 2.4v2.3M12 19.3v2.3M2.4 12h2.3M19.3 12h2.3M5.2 5.2l1.6 1.6M17.2 17.2l1.6 1.6M18.8 5.2l-1.6 1.6M6.8 17.2l-1.6 1.6" />
+            </g>
+          </svg>
+        </div>
+
+        <!-- Centered Display Headline with Clip Wipe -->
+        <h1 class="hero-title">
+          <span class="clip-line"><span class="anim-headline-1">Precision orthodontics with</span></span>
+          <span class="clip-line"><span class="anim-headline-2">modern specialist care</span></span>
+        </h1>
+
+        <!-- Subline -->
+        <p class="hero-subline" id="anim-subline">
+          Braces, clear aligners and jaw correction by Dr. Firdous Ahmad War — Consultant
+          at Sheikh Ul Alam Hospital, Bemina, Srinagar.
+        </p>
+
+        <!-- Dual Pill Action Buttons -->
+        <div class="hero-actions">
+          <a href="#booking" class="btn-primary" id="anim-btn-1">
+            <span>Book Appointment</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x38e19141e6734da3:0x26bca5ed5d8af7fe" target="_blank" rel="noopener noreferrer" class="btn-glass" id="anim-btn-2">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" />
+            </svg>
+            <span>Clinic Directions</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quiet Live Clinic Hours Indicator -->
+      <div class="hero-meta-strip" id="anim-status-strip">
+        <span class="live-dot" id="live-status-dot"></span>
+        <span id="live-status-text">Mon–Sat · 9:30 AM – 8:00 PM</span>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TRUST METRICS RIBBON
+    ====================================================================== -->
+    <div class="metrics-bar">
+      <div class="metrics-grid reveal">
+        <div class="metric-card">
+          <div class="metric-value">10<span>+</span></div>
+          <div class="metric-label">Years MDS Experience</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">5.0<span>★</span></div>
+          <div class="metric-label">42 Google Reviews</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">MDS</div>
+          <div class="metric-label">Orthodontist Specialist</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">Bemina</div>
+          <div class="metric-label">Sheikh Ul Alam Consultant</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================================
+         TREATMENTS — Interactive Ember-Glass Cards
+    ====================================================================== -->
+    <section id="treatments" class="section section-ember">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow-pill">
+            <svg class="sun-mini" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+            </svg>
+            Orthodontic Disciplines
+          </span>
+          <h2 class="section-title">Designed for lasting <span class="accent-ember">alignment</span></h2>
+          <p class="section-lead">
+            Every treatment plan is individually mapped by Dr. Firdous Ahmad War following a clinical bite and facial evaluation. Select any discipline to jump straight to booking.
+          </p>
+        </div>
+
+        <div class="treatments-grid reveal">
+          <!-- Card 01 -->
+          <div class="glass-card treatment-card" data-spotlight data-select-treatment="Braces (Metal / Ceramic / Self-Ligating)" role="button" tabindex="0">
+            <div>
+              <div class="treatment-top">
+                <span class="treatment-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 12h18" />
+                    <rect x="4.5" y="9" width="3.5" height="6" rx="1" />
+                    <rect x="10.25" y="8.5" width="3.5" height="7" rx="1" />
+                    <rect x="16" y="9" width="3.5" height="6" rx="1" />
+                  </svg>
+                </span>
+                <span class="treatment-index">01</span>
+              </div>
+              <h3>Braces Systems</h3>
+              <p>Precision Metal, Ceramic and Self-Ligating fixed orthodontics engineered for predictable, stable tooth movement across teens and adults.</p>
+            </div>
+            <div class="treatment-footer">
+              <span>Metal · Ceramic · Self-Ligating</span>
+              <span class="treatment-arrow">Select <span>→</span></span>
+            </div>
+          </div>
+
+          <!-- Card 02 -->
+          <div class="glass-card treatment-card" data-spotlight data-select-treatment="Clear Aligners" role="button" tabindex="0">
+            <div>
+              <div class="treatment-top">
+                <span class="treatment-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 13c0-4.5 3.6-7.5 8-7.5s8 3 8 7.5c0 3-2 5.5-4 5.5-1.6 0-2.5-1.2-4-1.2s-2.4 1.2-4 1.2c-2 0-4-2.5-4-5.5Z" />
+                    <path d="M7.5 11.5c1.5-1.2 3-1.8 4.5-1.8s3 .6 4.5 1.8" />
+                  </svg>
+                </span>
+                <span class="treatment-index">02</span>
+              </div>
+              <h3>Clear Aligners</h3>
+              <p>Custom transparent removable trays planned digitally and supervised at every phase directly by an MDS Orthodontist for discreet alignment.</p>
+            </div>
+            <div class="treatment-footer">
+              <span>Invisible · Removable Trays</span>
+              <span class="treatment-arrow">Select <span>→</span></span>
+            </div>
+          </div>
+
+          <!-- Card 03 -->
+          <div class="glass-card treatment-card" data-spotlight data-select-treatment="Jaw Correction & Bite Alignment" role="button" tabindex="0">
+            <div>
+              <div class="treatment-top">
+                <span class="treatment-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 7c2.5 1.5 4.8 2 7 2s4.5-.5 7-2" />
+                    <path d="M4 13c0 4 3.6 7 8 7s8-3 8-7" />
+                    <path d="M12 9v11" />
+                  </svg>
+                </span>
+                <span class="treatment-index">03</span>
+              </div>
+              <h3>Jaw Correction</h3>
+              <p>Dentofacial orthopedic guidance for growing patients and functional bite alignment addressing overbite, underbite, and balanced facial harmony.</p>
+            </div>
+            <div class="treatment-footer">
+              <span>Overbite · Underbite · Growth Care</span>
+              <span class="treatment-arrow">Select <span>→</span></span>
+            </div>
+          </div>
+
+          <!-- Card 04 -->
+          <div class="glass-card treatment-card" data-spotlight data-select-treatment="Orthodontic Consultation / Implants" role="button" tabindex="0">
+            <div>
+              <div class="treatment-top">
+                <span class="treatment-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l2.2 5.4L20 10.6l-4.4 3.7 1.4 5.7-5-3.1-5 3.1 1.4-5.7L4 10.6l5.8-2.2L12 3Z" />
+                  </svg>
+                </span>
+                <span class="treatment-index">04</span>
+              </div>
+              <h3>Consultation &amp; Implants</h3>
+              <p>Comprehensive first-visit diagnosis, post-braces retainers, and restorative dental implants delivered with clear timelines and honest guidance.</p>
+            </div>
+            <div class="treatment-footer">
+              <span>Evaluation · Retainers · Implants</span>
+              <span class="treatment-arrow">Select <span>→</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seamless 4-Step Clinical Pathway -->
+        <div class="pathway-grid reveal">
+          <div class="pathway-step">
+            <div class="pathway-num">PHASE 01</div>
+            <div class="pathway-title">Consultation</div>
+            <div class="pathway-desc">Unhurried clinical check and bite assessment with Dr. Firdous.</div>
+          </div>
+          <div class="pathway-step">
+            <div class="pathway-num">PHASE 02</div>
+            <div class="pathway-title">Precision Plan</div>
+            <div class="pathway-desc">Clear timeline, appliance choice, and predictable milestones.</div>
+          </div>
+          <div class="pathway-step">
+            <div class="pathway-num">PHASE 03</div>
+            <div class="pathway-title">Active Alignment</div>
+            <div class="pathway-desc">Regular MDS-led adjustments or sequential aligner progression.</div>
+          </div>
+          <div class="pathway-step">
+            <div class="pathway-num">PHASE 04</div>
+            <div class="pathway-title">Retention</div>
+            <div class="pathway-desc">Custom retention protection built for long-term smile stability.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SPECIALIST DOSSIER — Dr. Firdous Ahmad War
+    ====================================================================== -->
+    <section id="specialist" class="section">
+      <div class="container">
+        <div class="specialist-grid reveal">
+          <!-- Left Dossier Card -->
+          <div class="dossier-card">
+            <div class="dossier-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="#14100e">
+                <path d="M12 1.8c.55 5.45 4.75 9.65 10.2 10.2-5.45.55-9.65 4.75-10.2 10.2-.55-5.45-4.75-9.65-10.2-10.2C7.25 11.45 11.45 7.25 12 1.8Z" />
+              </svg>
+            </div>
+            <h2 class="dossier-name">Dr. Firdous Ahmad War</h2>
+            <p class="dossier-role">MDS Orthodontist · 10+ Years Practice</p>
+
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Specialty</dt>
+                <dd>Braces · Aligners · Jaw Correction</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Hospital</dt>
+                <dd>Sheikh Ul Alam Hospital</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Location</dt>
+                <dd>Bemina, Srinagar</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Direct Desk</dt>
+                <dd><a href="tel:+919596636485" style="color:var(--sun);">+91 95966 36485</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Right Philosophy Copy -->
+          <div class="specialist-copy">
+            <span class="eyebrow-pill">
+              <svg class="sun-mini" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="12" r="5" />
+              </svg>
+              The Specialist
+            </span>
+
+            <blockquote class="specialist-quote">
+              “Great orthodontics restores lasting <span>balance</span> between bite function, facial proportion, and natural confidence.”
+            </blockquote>
+
+            <div class="specialist-body">
+              <p>
+                With over a decade of focused orthodontic care in Srinagar, Dr. Firdous Ahmad War combines structured clinical biomechanics with calm, transparent guidance from your first evaluation to your final retainer check.
+              </p>
+              <p>
+                Serving as Consultant at Sheikh Ul Alam Hospital and practicing at BracesHub Dental in Bemina, every braces placement, aligner stage, and jaw correction plan is overseen directly by the specialist.
+              </p>
+            </div>
+
+            <div class="specialist-actions">
+              <a href="#booking" class="ui-btn-primary">
+                <span>Schedule Consultation</span>
+                <span>→</span>
+              </a>
+              <a href="tel:+919596636485" class="ui-btn-glass">
+                <span>Call +91 95966 36485</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         APPOINTMENT BOOKING SYSTEM (Dispatches directly to 9596636485)
+    ====================================================================== -->
+    <section id="booking" class="section section-ember">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow-pill">
+            <svg class="sun-mini" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+            </svg>
+            Direct Booking System
+          </span>
+          <h2 class="section-title">Reserve your <span class="accent-gold">consultation</span></h2>
+          <p class="section-lead">
+            Select your treatment, date and preferred time window. Your appointment dossier dispatches directly to the clinic desk at <span style="color:var(--text);">+91 95966 36485</span>.
+          </p>
+        </div>
+
+        <div class="booking-shell reveal">
+          <!-- Left Interactive 3-Step Flow -->
+          <div class="booking-main">
+            <!-- Stepper -->
+            <div class="stepper" id="booking-stepper">
+              <div class="stepper-labels">
+                <button type="button" onclick="goToStep(1)" class="step-indicator is-active" data-step="1"><span>01</span> · Treatment</button>
+                <button type="button" onclick="goToStep(2)" class="step-indicator" data-step="2"><span>02</span> · Schedule</button>
+                <button type="button" onclick="goToStep(3)" class="step-indicator" data-step="3"><span>03</span> · Details</button>
+              </div>
+              <div class="stepper-track">
+                <div class="stepper-bar" id="stepper-progress"></div>
+              </div>
+            </div>
+
+            <form id="booking-form" novalidate>
+              <!-- STEP 1: TREATMENT -->
+              <div id="step-1" class="step-panel">
+                <h3 class="step-title">Select orthodontic care</h3>
+                <p class="step-sub">Choose the primary discipline you would like to consult Dr. Firdous about.</p>
+
+                <div class="option-grid-2">
+                  <button type="button" data-treatment="Braces (Metal / Ceramic / Self-Ligating)" aria-pressed="true" class="treatment-btn glass-option is-selected">
+                    <span class="opt-title">Braces Systems</span>
+                    <span class="opt-meta">Metal, Ceramic &amp; Self-Ligating</span>
+                  </button>
+                  <button type="button" data-treatment="Clear Aligners" aria-pressed="false" class="treatment-btn glass-option">
+                    <span class="opt-title">Clear Aligners</span>
+                    <span class="opt-meta">Removable custom transparent trays</span>
+                  </button>
+                  <button type="button" data-treatment="Jaw Correction & Bite Alignment" aria-pressed="false" class="treatment-btn glass-option">
+                    <span class="opt-title">Jaw Correction</span>
+                    <span class="opt-meta">Overbite, underbite &amp; bite balance</span>
+                  </button>
+                  <button type="button" data-treatment="Orthodontic Consultation / Implants" aria-pressed="false" class="treatment-btn glass-option">
+                    <span class="opt-title">Consultation / Implants</span>
+                    <span class="opt-meta">Evaluation, retainers or implants</span>
+                  </button>
+                </div>
+
+                <label class="field-label">Visit Classification</label>
+                <div class="option-grid-2" style="max-width:440px;">
+                  <button type="button" data-visittype="New Patient Consultation" aria-pressed="true" class="visit-type-btn glass-option center is-selected">
+                    <span class="opt-title" style="font-size:13.5px;">New Patient</span>
+                  </button>
+                  <button type="button" data-visittype="Follow-Up / Adjustment" aria-pressed="false" class="visit-type-btn glass-option center">
+                    <span class="opt-title" style="font-size:13.5px;">Follow-Up Visit</span>
+                  </button>
+                </div>
+
+                <div class="step-actions end">
+                  <button type="button" onclick="goToStep(2)" class="ui-btn-primary">
+                    <span>Continue to Schedule</span>
+                    <span>→</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- STEP 2: DATE & TIME -->
+              <div id="step-2" class="step-panel hidden">
+                <h3 class="step-title">Choose date &amp; window</h3>
+                <p class="step-sub">Open Monday through Saturday, 9:30 AM – 8:00 PM IST. Closed on Sundays.</p>
+
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                  <label class="field-label" style="margin:0;">Available Dates</label>
+                  <span style="font-size:11.5px; color:var(--text-muted);">Swipe →</span>
+                </div>
+                <div id="date-strip" class="date-strip no-scrollbar" role="group" aria-label="Available clinic dates">
+                  <!-- Populated dynamically via JS in IST -->
+                </div>
+
+                <label class="field-label">Preferred Time Slot</label>
+                <div class="option-grid-4" id="time-grid" role="group" aria-label="Preferred time slots">
+                  <button type="button" data-time="10:00 AM" data-minutes="600" aria-pressed="false" class="time-btn glass-option center"><span class="opt-title" style="font-size:13px;">10:00 AM</span></button>
+                  <button type="button" data-time="11:00 AM" data-minutes="660" aria-pressed="true" class="time-btn glass-option center is-selected"><span class="opt-title" style="font-size:13px;">11:00 AM</span></button>
+                  <button type="button" data-time="12:00 PM" data-minutes="720" aria-pressed="false" class="time-btn glass-option center"><span class="opt-title" style="font-size:13px;">12:00 PM</span></button>
+                  <button type="button" data-time="01:00 PM" data-minutes="780" aria-pressed="false" class="time-btn glass-option center"><span class="opt-title" style="font-size:13px;">01:00 PM</span></button>
+                  <button type="button" data-time="02:30 PM" data-minutes="870" aria-pressed="false" class="time-btn glass-option center"><span class="opt-title" style="font-size:13px;">02:30 PM</span></button>
+                  <button type="button" data-time="04:00 PM" data-minutes="960" aria-pressed="false" class="time-btn glass-option center"><span class="opt-title" style="font-size:13px;">04:00 PM</span></button>
+                  <button type="button" data-time="05:30 PM" data-minutes="1050" aria-pressed="false" class="time-btn glass-option center"><span class="opt-title" style="font-size:13px;">05:30 PM</span></button>
+                  <button type="button" data-time="07:00 PM" data-minutes="1140" aria-pressed="false" class="time-btn glass-option center"><span class="opt-title" style="font-size:13px;">07:00 PM</span></button>
+                </div>
+                <p class="slot-note" id="slot-availability-note"></p>
+
+                <div class="step-actions">
+                  <button type="button" onclick="goToStep(1)" class="ui-btn-glass">← Back</button>
+                  <button type="button" onclick="goToStep(3)" class="ui-btn-primary">
+                    <span>Patient Details</span>
+                    <span>→</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- STEP 3: PATIENT DETAILS -->
+              <div id="step-3" class="step-panel hidden">
+                <h3 class="step-title">Patient details</h3>
+                <p class="step-sub">Your details are cleanly formatted and prepared to send directly to clinic reception (+91 95966 36485).</p>
+
+                <div class="form-grid">
+                  <div>
+                    <label for="patient-name" class="field-label">Full Name *</label>
+                    <input type="text" id="patient-name" name="name" autocomplete="name" required placeholder="Patient full name" class="glass-input" />
+                  </div>
+                  <div>
+                    <label for="patient-phone" class="field-label">Mobile Number *</label>
+                    <input type="tel" id="patient-phone" name="phone" autocomplete="tel" inputmode="tel" required placeholder="10-digit mobile number" class="glass-input" />
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <div>
+                    <label for="patient-age" class="field-label">Age (Optional)</label>
+                    <input type="number" id="patient-age" name="age" min="4" max="105" inputmode="numeric" placeholder="e.g. 22" class="glass-input" />
+                  </div>
+                  <div>
+                    <label for="patient-notes" class="field-label">Brief Note (Optional)</label>
+                    <input type="text" id="patient-notes" name="notes" placeholder="e.g. Braces inquiry, jaw pain" class="glass-input" />
+                  </div>
+                </div>
+
+                <div id="form-error" class="form-error hidden" role="alert">
+                  <span id="form-error-text">Please enter your full name and a valid 10-digit mobile number.</span>
+                </div>
+
+                <div class="step-actions">
+                  <button type="button" onclick="goToStep(2)" class="ui-btn-glass">← Back</button>
+                  <button type="submit" class="ui-btn-primary">
+                    <span>Prepare WhatsApp Booking</span>
+                    <span>→</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Instant Confirmation Dossier -->
+            <div id="booking-confirmed" class="step-panel hidden">
+              <div class="confirm-head">
+                <div>
+                  <span style="display:block; font-size:11px; letter-spacing:0.12em; text-transform:uppercase; color:var(--sun); margin-bottom:6px;">Dossier Ready</span>
+                  <h3 class="step-title" style="margin-bottom:4px;">Appointment prepared.</h3>
+                  <p class="step-sub" style="margin:0;">Tap below to send your booking details to <span style="color:var(--text);">+91 95966 36485</span> on WhatsApp.</p>
+                </div>
+                <span id="confirm-ref" class="confirm-ref">#BH-0000</span>
+              </div>
+
+              <dl class="ticket-grid">
+                <div class="summary-item">
+                  <dt>Patient</dt>
+                  <dd id="ticket-name">—</dd>
+                  <dd id="ticket-phone" class="sub">—</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Discipline</dt>
+                  <dd id="ticket-treatment">—</dd>
+                  <dd id="ticket-visittype" class="sub">—</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Requested Slot</dt>
+                  <dd id="ticket-datetime" class="ember">—</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Clinic</dt>
+                  <dd>BracesHub Dental</dd>
+                  <dd class="sub">Bemina, Srinagar</dd>
+                </div>
+              </dl>
+
+              <div class="ticket-actions">
+                <a id="whatsapp-dispatch-btn" href="#" target="_blank" rel="noopener noreferrer" class="ui-btn-wa">
+                  <span>Send on WhatsApp (9596636485)</span>
+                  <span>↗</span>
+                </a>
+                <button type="button" onclick="copyBookingDetails()" class="ui-btn-glass">Copy Summary</button>
+              </div>
+
+              <div class="step-actions" style="margin-top:0;">
+                <a href="tel:+919596636485" style="font-size:13px; color:var(--text);">Or call reception: +91 95966 36485</a>
+                <button type="button" onclick="resetBooking()" style="font-size:13px; color:var(--text-muted); text-decoration:underline; text-underline-offset:4px;">Book another slot</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Live Summary Aside -->
+          <aside class="booking-aside" aria-label="Live appointment summary">
+            <div>
+              <div class="aside-header">
+                <span>Visit Summary</span>
+                <span class="gold">Srinagar</span>
+              </div>
+
+              <dl class="summary-list">
+                <div class="summary-item">
+                  <dt>Specialist</dt>
+                  <dd>Dr. Firdous Ahmad War</dd>
+                  <dd class="sub">MDS Orthodontist · 10+ Yrs</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Treatment</dt>
+                  <dd id="summary-treatment">Braces (Metal / Ceramic / Self-Ligating)</dd>
+                  <dd id="summary-visittype" class="sub">New Patient Consultation</dd>
+                </div>
+                <div class="summary-item">
+                  <dt>Date &amp; Time</dt>
+                  <dd id="summary-date">Selecting date...</dd>
+                  <dd id="summary-time" class="ember">11:00 AM</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="aside-footer">
+              <div class="aside-footer-row">
+                <span style="color:var(--text-muted);">Clinic Desk</span>
+                <a href="tel:+919596636485">+91 95966 36485</a>
+              </div>
+              <div class="aside-footer-row">
+                <span style="color:var(--text-muted);">Dispatch</span>
+                <span style="color:var(--text);">WhatsApp / Call</span>
+              </div>
+              <div class="aside-footer-row">
+                <span style="color:var(--text-muted);">Hours</span>
+                <span style="color:var(--text);">9:30 AM – 8:00 PM</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         PATIENT REVIEWS
+    ====================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow-pill">
+            <svg class="sun-mini" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+            </svg>
+            Patient Perspectives
+          </span>
+          <h2 class="section-title">Rated <span class="accent-gold">5.0</span> across 42 reviews</h2>
+        </div>
+
+        <div class="reviews-grid reveal">
+          <article class="glass-card review-card" data-spotlight>
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+              </div>
+              <p class="review-quote">“Dr. Firdous explained every phase of my braces treatment with patience. The Bemina clinic is spotless, calm, and always punctual.”</p>
+            </div>
+            <div class="review-meta">Braces Care · Srinagar</div>
+          </article>
+
+          <article class="glass-card review-card" data-spotlight>
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+              </div>
+              <p class="review-quote">“Chose clear aligners after consulting Dr. Firdous. Having an MDS specialist oversee every adjustment made the entire outcome effortless.”</p>
+            </div>
+            <div class="review-meta">Clear Aligners · Bemina</div>
+          </article>
+
+          <article class="glass-card review-card" data-spotlight>
+            <div>
+              <div class="review-stars" aria-label="5 out of 5 stars">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.2L22 9.2l-5 4.8 1.2 6.8L12 17.5 5.8 20.8 7 14 2 9.2l7.1-1L12 2Z"/></svg>
+              </div>
+              <p class="review-quote">“Remarkably gentle approach to jaw correction and bite alignment. Honest, clear advice with zero unnecessary procedures.”</p>
+            </div>
+            <div class="review-meta">Jaw Correction · Verified</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         LOCATION & HARMONIZED GOOGLE MAP
+    ====================================================================== -->
+    <section id="location" class="section section-ember">
+      <div class="container">
+        <div class="location-grid reveal">
+          <div class="glass-card location-card">
+            <div>
+              <span class="eyebrow-pill" style="margin-bottom:16px;">
+                <svg class="sun-mini" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <circle cx="12" cy="12" r="5" />
+                </svg>
+                Visit the Clinic
+              </span>
+              <h2 class="section-title" style="font-size:clamp(1.9rem,3.2vw,2.6rem); margin-bottom:20px;">Bemina, Srinagar</h2>
+
+              <dl class="info-list">
+                <div class="info-item">
+                  <dt>Clinic Address</dt>
+                  <dd>BracesHub Dental — Orthodontist &amp; Implant Clinic</dd>
+                  <dd class="muted">Main Rd Bemina, Behind Best Bakers, Near Bypass Bridge, Alamdar Housing Colony, Srinagar, J&amp;K 190018</dd>
+                </div>
+                <div class="info-item">
+                  <dt>Opening Hours</dt>
+                  <dd style="display:flex; justify-content:space-between; gap:12px;"><span>Monday – Saturday</span><span style="color:var(--sun);">9:30 AM – 8:00 PM</span></dd>
+                  <dd class="muted" style="display:flex; justify-content:space-between; gap:12px; margin-top:4px;"><span>Sunday</span><span>Closed</span></dd>
+                </div>
+                <div class="info-item">
+                  <dt>Telephone &amp; WhatsApp</dt>
+                  <dd><a href="tel:+919596636485" style="font-size:20px; color:var(--text);">+91 95966 36485</a></dd>
+                </div>
+              </dl>
+            </div>
+
+            <div>
+              <a href="https://maps.google.com/maps/place//data=!4m2!3m1!1s0x38e19141e6734da3:0x26bca5ed5d8af7fe" target="_blank" rel="noopener noreferrer" class="ui-btn-primary" style="width:100%;">
+                <span>Open in Google Maps</span>
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              class="map-embed"
+              title="BracesHub Dental — Dr. Firdous Ahmad War, Bemina Srinagar"
+              src="https://www.google.com/maps?q=BracesHub+Dental+Orthodontist+Implant+Clinic+Bemina+Srinagar&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         FAQ ACCORDION
+    ====================================================================== -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow-pill">
+            <svg class="sun-mini" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+            </svg>
+            Patient Notes
+          </span>
+          <h2 class="section-title">Common <span class="accent-ember">questions</span></h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item" data-open="true">
+            <button type="button" class="faq-toggle" aria-expanded="true" aria-controls="faq-a-1">
+              <span>How does appointment booking work?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" id="faq-a-1">
+              <div class="faq-inner">
+                <p class="faq-answer">Select your treatment, date and preferred time window in the booking system above. Submitting creates a clean appointment dossier and opens WhatsApp ready to send directly to +91 95966 36485 for prompt confirmation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-toggle" aria-expanded="false" aria-controls="faq-a-2">
+              <span>Braces or Clear Aligners — which suits me best?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" id="faq-a-2">
+              <div class="faq-inner">
+                <p class="faq-answer">Both achieve strong, lasting alignment when properly planned. During your initial consultation, Dr. Firdous evaluates your bite mechanics and lifestyle preferences to recommend the right option.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-toggle" aria-expanded="false" aria-controls="faq-a-3">
+              <span>When should jaw correction evaluations start?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" id="faq-a-3">
+              <div class="faq-inner">
+                <p class="faq-answer">Early jaw growth evaluations can start between ages 7 and 9, while braces and clear aligners remain highly effective for teenagers and adults at any age.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" data-open="false">
+            <button type="button" class="faq-toggle" aria-expanded="false" aria-controls="faq-a-4">
+              <span>Where is the clinic located in Bemina?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body" id="faq-a-4">
+              <div class="faq-inner">
+                <p class="faq-answer">Main Road Bemina, behind Best Bakers, near the Bemina Bypass Bridge in Alamdar Housing Colony, Srinagar (190018).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+  ====================================================================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <a href="#start" class="brand-link" style="margin-bottom:12px;">
+            <span class="brand-mark" style="width:28px; height:28px;">
+              <svg viewBox="0 0 24 24" fill="#080707">
+                <path d="M12 1.8c.55 5.45 4.75 9.65 10.2 10.2-5.45.55-9.65 4.75-10.2 10.2-.55-5.45-4.75-9.65-10.2-10.2C7.25 11.45 11.45 7.25 12 1.8Z" />
+              </svg>
+            </span>
+            <span class="brand-name" style="font-size:20px;">Dr. Firdous Ahmad War</span>
+          </a>
+          <p style="font-size:13px; color:var(--text-soft);">MDS Orthodontist · Consultant, Sheikh Ul Alam Hospital · Bemina, Srinagar</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#treatments">Treatments</a>
+          <a href="#specialist">Specialist</a>
+          <a href="#booking">Booking</a>
+          <a href="#location">Directions</a>
+          <a href="tel:+919596636485" style="color:var(--sun);">+91 95966 36485</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Dr. Firdous Ahmad War · BracesHub Dental</span>
+        <span>Bemina, Srinagar · Jammu &amp; Kashmir</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Ember-Glass Action Dock -->
+  <div class="mobile-dock" aria-label="Quick clinic actions">
+    <a href="tel:+919596636485" class="ui-btn-glass">Call Desk</a>
+    <a href="#booking" class="ui-btn-primary">Book Visit</a>
+  </div>
+
+  <!-- =====================================================================
+       VANILLA JS: PARTICLE RAYS, ENTRANCE MOTION, SCROLL UI & BOOKING ENGINE
+  ====================================================================== -->
+  <script>
+    const CLINIC_CONFIG = {
+      whatsappNumber: '919596636485',
+      doctorName: 'Dr. Firdous Ahmad War',
+      clinicName: 'BracesHub Dental, Bemina, Srinagar'
+    };
+
+    /* Calm, muted ParticleRays configuration (low glare, warm terracotta) */
+    const PARTICLE_RAYS_CONFIG = {
+      color: '#a84a3d',
+      particleColor: '#b87660',
+      angle: 0,
+      spread: 1,
+      particleCount: 16500,
+      sparkle: 0.68,
+      rippleStrength: 1,
+      intro: true,
+      intensity: 0.62,
+      length: 1,
+      originX: 0.5,
+      rayCount: 12,
+      particleSize: 1,
+      speed: 0.9,
+      hoverRadius: 0.16,
+      rippleSpeed: 1,
+      introDuration: 1.6,
+      lightMode: false
+    };
+
+    const bookingState = {
+      step: 1,
+      treatment: 'Braces (Metal / Ceramic / Self-Ligating)',
+      visitType: 'New Patient Consultation',
+      dateLabel: '',
+      dateIso: '',
+      isTodaySelected: false,
+      time: '11:00 AM',
+      name: '',
+      phone: '',
+      age: '',
+      notes: '',
+      refId: '',
+      formattedMessage: ''
+    };
+
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let toastTimer = null;
+
+    /* Helper: Return current date/time parts safely in Asia/Kolkata (IST) */
+    function getISTNow() {
+      const now = new Date();
+      try {
+        const parts = new Intl.DateTimeFormat('en-US', {
+          timeZone: 'Asia/Kolkata',
+          year: 'numeric',
+          month: 'numeric',
+          day: 'numeric',
+          hour: 'numeric',
+          minute: 'numeric',
+          weekday: 'short',
+          hour12: false
+        }).formatToParts(now);
+
+        const map = {};
+        parts.forEach(p => { map[p.type] = p.value; });
+        const hour = parseInt(map.hour, 10) % 24;
+        const minute = parseInt(map.minute, 10);
+        const dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+        return {
+          year: parseInt(map.year, 10),
+          month: parseInt(map.month, 10) - 1,
+          day: parseInt(map.day, 10),
+          weekday: dayMap[map.weekday] ?? now.getDay(),
+          hour,
+          minute,
+          totalMinutes: hour * 60 + minute
+        };
+      } catch (e) {
+        return {
+          year: now.getFullYear(),
+          month: now.getMonth(),
+          day: now.getDate(),
+          weekday: now.getDay(),
+          hour: now.getHours(),
+          minute: now.getMinutes(),
+          totalMinutes: now.getHours() * 60 + now.getMinutes()
+        };
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      initParticleRays();
+      initHeroVideo();
+      initHeroEntrance();
+      initScrollUI();
+      initCardSpotlights();
+      initScrollReveals();
+      initLiveClinicStatus();
+      initMobileMenu();
+      initTreatmentCards();
+      initFaqAccordion();
+      initBookingDates();
+      initBookingControls();
+      updateLiveSummary();
+    });
+
+    /* -------------------------------------------------------------------
+       0. VANILLA WEBGL PARTICLE RAYS ENGINE
+          Alpha-composited transparent canvas + offscreen pause observer
+          + 12 volumetric rays + 16,500 GPU particles (adaptive on mobile)
+    ------------------------------------------------------------------- */
+    class ParticleRays {
+      constructor(canvas, container, config = {}) {
+        this.canvas = canvas;
+        this.container = container;
+        this.config = Object.assign({}, PARTICLE_RAYS_CONFIG, config);
+        this.gl = null;
+        this.rafId = null;
+        this.startTime = performance.now();
+        this.activeCount = 0;
+        this.isVisible = true;
+        this.isDestroyed = false;
+
+        this.mouse = { x: 0.5, y: 0.5, targetX: 0.5, targetY: 0.5, active: 0, targetActive: 0 };
+        this.clickPulse = { x: 0.5, y: 0.5, time: -10 };
+
+        this.init();
+      }
+
+      hexToVec3(hex) {
+        const clean = hex.replace('#', '');
+        const full = clean.length === 3 ? clean.split('').map(c => c + c).join('') : clean;
+        const num = parseInt(full, 16);
+        return [
+          ((num >> 16) & 255) / 255,
+          ((num >> 8) & 255) / 255,
+          (num & 255) / 255
+        ];
+      }
+
+      compileShader(type, source) {
+        const gl = this.gl;
+        const shader = gl.createShader(type);
+        gl.shaderSource(shader, source);
+        gl.compileShader(shader);
+        if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+          console.warn('ParticleRays shader warning:', gl.getShaderInfoLog(shader));
+          gl.deleteShader(shader);
+          return null;
+        }
+        return shader;
+      }
+
+      createProgram(vsSrc, fsSrc) {
+        const gl = this.gl;
+        const vs = this.compileShader(gl.VERTEX_SHADER, vsSrc);
+        const fs = this.compileShader(gl.FRAGMENT_SHADER, fsSrc);
+        if (!vs || !fs) return null;
+        const program = gl.createProgram();
+        gl.attachShader(program, vs);
+        gl.attachShader(program, fs);
+        gl.linkProgram(program);
+        gl.deleteShader(vs);
+        gl.deleteShader(fs);
+        if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+          console.warn('ParticleRays link warning:', gl.getProgramInfoLog(program));
+          gl.deleteProgram(program);
+          return null;
+        }
+        return program;
+      }
+
+      setupGL() {
+        const gl = this.canvas.getContext('webgl', {
+          alpha: true,
+          premultipliedAlpha: true,
+          antialias: false,
+          depth: false,
+          stencil: false,
+          powerPreference: 'high-performance'
+        }) || this.canvas.getContext('experimental-webgl');
+
+        if (!gl) return false;
+        this.gl = gl;
+
+        const highFmt = gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER, gl.HIGH_FLOAT);
+        const fPrec = highFmt && highFmt.precision > 0 ? 'highp' : 'mediump';
+
+        /* Pass 1: Soft Volumetric Light Rays */
+        const rayVS = `
+          attribute vec2 aPos;
+          varying vec2 vUv;
+          void main() {
+            vUv = aPos * 0.5 + 0.5;
+            gl_Position = vec4(aPos, 0.0, 1.0);
+          }
+        `;
+
+        const rayFS = `
+          precision ${fPrec} float;
+          varying vec2 vUv;
+
+          uniform float uTime;
+          uniform vec2 uResolution;
+          uniform vec3 uColor;
+          uniform float uOriginX;
+          uniform float uAngle;
+          uniform float uSpread;
+          uniform float uRayCount;
+          uniform float uLength;
+          uniform float uIntensity;
+          uniform float uIntro;
+          uniform vec2 uMouse;
+          uniform float uMouseActive;
+          uniform float uHoverRadius;
+          uniform float uRippleStrength;
+          uniform float uRippleSpeed;
+          uniform vec2 uClickOrigin;
+          uniform float uClickTime;
+
+          void main() {
+            float aspect = uResolution.x / max(1.0, uResolution.y);
+            vec2 origin = vec2(uOriginX, 1.04);
+            vec2 p = (vUv - origin) * vec2(aspect, 1.0);
+
+            float dist = length(p) / max(0.25, uLength);
+            float theta = atan(p.x, -p.y) - uAngle;
+            float halfSpread = max(0.18, 0.88 * uSpread);
+            float t = theta / halfSpread;
+
+            float fanEnv = smoothstep(1.18, 0.10, abs(t));
+            float distEnv = smoothstep(1.42, 0.04, dist) * smoothstep(0.0, 0.08, dist);
+
+            float drift = sin(uTime * 0.34 + t * 2.8) * 0.055;
+            float wave1 = 0.5 - 0.5 * cos((t + drift) * uRayCount * 3.14159265);
+            float wave2 = 0.5 + 0.5 * cos((t - uTime * 0.035) * (uRayCount * 0.5) * 3.14159265);
+            float shafts = pow(wave1, 3.0) * 0.72 + pow(wave2, 2.5) * 0.28;
+            float coreGlow = exp(-dist * 3.6) * 0.30;
+
+            float dMouse = length((vUv - uMouse) * vec2(aspect, 1.0));
+            float hWave = exp(-dMouse * dMouse / max(0.002, uHoverRadius * uHoverRadius * 0.9)) * uMouseActive;
+            float ripple = 1.0 + sin(dMouse * 30.0 - uTime * 3.8 * uRippleSpeed) * 0.14 * hWave * uRippleStrength;
+
+            float dClick = length((vUv - uClickOrigin) * vec2(aspect, 1.0));
+            float cAge = max(0.0, uTime - uClickTime);
+            float cRing = exp(-pow(dClick - cAge * 0.52 * uRippleSpeed, 2.0) * 85.0)
+                        * exp(-cAge * 2.1)
+                        * step(0.001, uClickTime)
+                        * uRippleStrength;
+
+            float front = uIntro * 1.65;
+            float introMask = (1.0 - smoothstep(front - 0.24, front + 0.08, dist)) * smoothstep(0.0, 0.05, uIntro);
+
+            float alpha = (shafts * fanEnv * distEnv * 0.36 + coreGlow * fanEnv) * ripple * introMask * uIntensity;
+            alpha += cRing * 0.13 * uIntensity * fanEnv;
+            alpha *= smoothstep(1.0, 0.84, vUv.y) * smoothstep(0.0, 0.24, vUv.y);
+            alpha = clamp(alpha, 0.0, 0.38);
+
+            gl_FragColor = vec4(uColor * alpha, alpha);
+          }
+        `;
+
+        /* Pass 2: Shimmering GPU Particles */
+        const particleVS = `
+          attribute float aRayIndex;
+          attribute float aOffset;
+          attribute float aRadius;
+          attribute float aSpeed;
+          attribute float aSize;
+          attribute float aPhase;
+          attribute float aHueVar;
+
+          uniform float uTime;
+          uniform vec2 uResolution;
+          uniform float uDpr;
+          uniform float uOriginX;
+          uniform float uAngle;
+          uniform float uSpread;
+          uniform float uRayCount;
+          uniform float uLength;
+          uniform float uSpeed;
+          uniform float uSparkle;
+          uniform float uParticleSize;
+          uniform float uIntensity;
+          uniform float uIntro;
+          uniform vec2 uMouse;
+          uniform float uMouseActive;
+          uniform float uHoverRadius;
+          uniform float uRippleStrength;
+          uniform float uRippleSpeed;
+          uniform vec2 uClickOrigin;
+          uniform float uClickTime;
+
+          varying float vAlpha;
+          varying float vHueVar;
+
+          void main() {
+            float aspect = uResolution.x / max(1.0, uResolution.y);
+            float halfSpread = max(0.18, 0.88 * uSpread);
+
+            float raySlot = ((aRayIndex + 0.5) / max(1.0, uRayCount)) * 2.0 - 1.0;
+            float rayWidth = (halfSpread / max(1.0, uRayCount)) * 1.45;
+            float drift = sin(uTime * 0.34 + raySlot * 2.8) * 0.055 * halfSpread;
+            float baseTheta = raySlot * halfSpread + drift + aOffset * rayWidth + uAngle;
+
+            float r = fract(aRadius + uTime * 0.036 * uSpeed * aSpeed);
+            float dist = r * 1.38 * uLength;
+            float flutter = sin(uTime * 0.65 * uSpeed + aPhase + r * 5.2) * 0.015 * (0.25 + r);
+
+            vec2 dir = vec2(sin(baseTheta), -cos(baseTheta));
+            vec2 perp = vec2(cos(baseTheta), sin(baseTheta));
+            vec2 p = dir * dist + perp * flutter;
+            vec2 uv = vec2(uOriginX + p.x / aspect, 1.04 + p.y);
+
+            vec2 toMouse = (uv - uMouse) * vec2(aspect, 1.0);
+            float dMouse = length(toMouse);
+            float hInf = smoothstep(uHoverRadius, 0.0, dMouse) * uMouseActive;
+            float hWave = sin(dMouse * 42.0 - uTime * 4.2 * uRippleSpeed);
+            vec2 pushDir = dMouse > 0.0001 ? normalize(toMouse) : vec2(0.0, 1.0);
+            vec2 disp = pushDir * hInf * (0.025 + hWave * 0.015) * uRippleStrength;
+
+            vec2 toClick = (uv - uClickOrigin) * vec2(aspect, 1.0);
+            float dClick = length(toClick);
+            float cAge = max(0.0, uTime - uClickTime);
+            float cRing = exp(-pow(dClick - cAge * 0.52 * uRippleSpeed, 2.0) * 90.0)
+                        * exp(-cAge * 2.1)
+                        * step(0.001, uClickTime);
+            vec2 cDir = dClick > 0.0001 ? normalize(toClick) : vec2(0.0, 1.0);
+            disp += cDir * cRing * 0.038 * uRippleStrength;
+
+            uv += vec2(disp.x / aspect, disp.y);
+
+            float front = uIntro * 1.56;
+            float introMask = (1.0 - smoothstep(front - 0.20, front + 0.06, dist)) * smoothstep(0.0, 0.07, uIntro);
+
+            float tw = 0.5 + 0.5 * sin(uTime * (2.0 + aSpeed * 1.4) * max(0.2, uSpeed) + aPhase * 3.0);
+            float sparkle = mix(1.0, 0.36 + 0.85 * pow(tw, 2.2), uSparkle);
+
+            float rFade = smoothstep(0.0, 0.08, r) * smoothstep(1.0, 0.30, r);
+            float vFade = smoothstep(0.0, 0.24, uv.y) * smoothstep(1.0, 0.90, uv.y);
+            float hFade = smoothstep(0.0, 0.06, uv.x) * smoothstep(1.0, 0.94, uv.x);
+            float hoverBoost = 1.0 + hInf * 0.40 + cRing * 0.72;
+
+            vAlpha = clamp(rFade * vFade * hFade * sparkle * introMask * hoverBoost * uIntensity * 0.44, 0.0, 0.62);
+            vHueVar = aHueVar;
+
+            gl_Position = vec4(uv * 2.0 - 1.0, 0.0, 1.0);
+            gl_PointSize = clamp(aSize * uParticleSize * uDpr * (0.72 + sparkle * 0.34 + cRing * 0.55) * mix(1.12, 0.62, r), 1.0, 5.5);
+          }
+        `;
+
+        const particleFS = `
+          precision ${fPrec} float;
+          varying float vAlpha;
+          varying float vHueVar;
+          uniform vec3 uColor;
+          uniform vec3 uParticleColor;
+
+          void main() {
+            vec2 pc = gl_PointCoord - 0.5;
+            float d = length(pc);
+            if (d > 0.5) discard;
+            float glow = pow(1.0 - d * 2.0, 2.3) * vAlpha;
+            vec3 col = mix(uColor, uParticleColor, vHueVar);
+            gl_FragColor = vec4(col * glow, glow);
+          }
+        `;
+
+        this.rayProgram = this.createProgram(rayVS, rayFS);
+        this.particleProgram = this.createProgram(particleVS, particleFS);
+        if (!this.rayProgram || !this.particleProgram) return false;
+
+        this.quadBuffer = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, this.quadBuffer);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+
+        const count = Math.max(1000, this.config.particleCount);
+        const rayCount = Math.max(1, this.config.rayCount);
+        const rayIndices = new Float32Array(count);
+        const offsets = new Float32Array(count);
+        const radii = new Float32Array(count);
+        const speeds = new Float32Array(count);
+        const sizes = new Float32Array(count);
+        const phases = new Float32Array(count);
+        const hueVars = new Float32Array(count);
+
+        let seed = 1337;
+        const rand = () => {
+          seed = (seed * 16807) % 2147483647;
+          return (seed - 1) / 2147483646;
+        };
+
+        for (let i = 0; i < count; i++) {
+          rayIndices[i] = Math.floor(rand() * rayCount);
+          const isDust = rand() < 0.16;
+          offsets[i] = isDust
+            ? (rand() * 2 - 1) * 4.5
+            : ((rand() + rand() + rand()) / 3 - 0.5) * 2.15;
+          radii[i] = Math.pow(rand(), 0.78);
+          speeds[i] = 0.52 + rand() * 0.95;
+          sizes[i] = isDust ? (0.65 + rand() * 0.9) : (0.75 + Math.pow(rand(), 1.8) * 1.55);
+          phases[i] = rand() * Math.PI * 2;
+          hueVars[i] = rand();
+        }
+
+        this.totalCount = count;
+        this.buffers = {
+          aRayIndex: this.makeBuffer(rayIndices),
+          aOffset: this.makeBuffer(offsets),
+          aRadius: this.makeBuffer(radii),
+          aSpeed: this.makeBuffer(speeds),
+          aSize: this.makeBuffer(sizes),
+          aPhase: this.makeBuffer(phases),
+          aHueVar: this.makeBuffer(hueVars)
+        };
+
+        this.rayUniforms = this.getUniforms(this.rayProgram, [
+          'uTime', 'uResolution', 'uColor', 'uOriginX', 'uAngle', 'uSpread',
+          'uRayCount', 'uLength', 'uIntensity', 'uIntro', 'uMouse', 'uMouseActive',
+          'uHoverRadius', 'uRippleStrength', 'uRippleSpeed', 'uClickOrigin', 'uClickTime'
+        ]);
+        this.particleUniforms = this.getUniforms(this.particleProgram, [
+          'uTime', 'uResolution', 'uDpr', 'uOriginX', 'uAngle', 'uSpread',
+          'uRayCount', 'uLength', 'uSpeed', 'uSparkle', 'uParticleSize',
+          'uIntensity', 'uIntro', 'uMouse', 'uMouseActive', 'uHoverRadius',
+          'uRippleStrength', 'uRippleSpeed', 'uClickOrigin', 'uClickTime',
+          'uColor', 'uParticleColor'
+        ]);
+
+        this.rayPosLoc = gl.getAttribLocation(this.rayProgram, 'aPos');
+        this.particleAttrLocs = {};
+        Object.keys(this.buffers).forEach(name => {
+          this.particleAttrLocs[name] = gl.getAttribLocation(this.particleProgram, name);
+        });
+
+        this.colorVec = this.hexToVec3(this.config.color);
+        this.particleColorVec = this.hexToVec3(this.config.particleColor);
+        return true;
+      }
+
+      init() {
+        try {
+          if (!this.setupGL()) return;
+          this.bindEvents();
+          this.resize();
+
+          if (prefersReducedMotion) {
+            this.render(10.0, 1.0);
+          } else {
+            this.startLoop();
+          }
+        } catch (err) {
+          console.warn('ParticleRays disabled:', err);
+        }
+      }
+
+      makeBuffer(data) {
+        const gl = this.gl;
+        const buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+        return buf;
+      }
+
+      getUniforms(program, names) {
+        const map = {};
+        names.forEach(n => { map[n] = this.gl.getUniformLocation(program, n); });
+        return map;
+      }
+
+      bindEvents() {
+        const host = this.container.closest('.hero-stage') || this.container;
+
+        this.onResize = () => this.resize();
+        window.addEventListener('resize', this.onResize, { passive: true });
+
+        this.onPointerMove = (e) => {
+          const rect = this.container.getBoundingClientRect();
+          if (rect.width <= 0 || rect.height <= 0) return;
+          const pt = (e.touches && e.touches.length > 0) ? e.touches[0] : e;
+          if (pt.clientX === undefined || pt.clientY === undefined) return;
+          this.mouse.targetX = (pt.clientX - rect.left) / rect.width;
+          this.mouse.targetY = 1.0 - (pt.clientY - rect.top) / rect.height;
+          this.mouse.targetActive = 1.0;
+        };
+
+        this.onPointerLeave = () => {
+          this.mouse.targetActive = 0.0;
+        };
+
+        this.onPointerDown = (e) => {
+          const rect = this.container.getBoundingClientRect();
+          if (rect.width <= 0 || rect.height <= 0) return;
+          const pt = (e.touches && e.touches.length > 0) ? e.touches[0] : e;
+          if (pt.clientX === undefined || pt.clientY === undefined) return;
+          this.clickPulse.x = (pt.clientX - rect.left) / rect.width;
+          this.clickPulse.y = 1.0 - (pt.clientY - rect.top) / rect.height;
+          this.clickPulse.time = (performance.now() - this.startTime) * 0.001;
+        };
+
+        host.addEventListener('pointermove', this.onPointerMove, { passive: true });
+        host.addEventListener('pointerleave', this.onPointerLeave, { passive: true });
+        host.addEventListener('pointerdown', this.onPointerDown, { passive: true });
+        host.addEventListener('touchmove', this.onPointerMove, { passive: true });
+        host.addEventListener('touchend', this.onPointerLeave, { passive: true });
+
+        /* Pause rendering when hero is scrolled out of view to save battery */
+        if ('IntersectionObserver' in window && !prefersReducedMotion) {
+          this.observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              this.isVisible = entry.isIntersecting;
+              if (this.isVisible && !this.rafId) {
+                this.startLoop();
+              } else if (!this.isVisible && this.rafId) {
+                cancelAnimationFrame(this.rafId);
+                this.rafId = null;
+              }
+            });
+          }, { threshold: 0.01 });
+          this.observer.observe(host);
+        }
+
+        /* Graceful WebGL context loss & restoration */
+        this.canvas.addEventListener('webglcontextlost', (e) => {
+          e.preventDefault();
+          if (this.rafId) {
+            cancelAnimationFrame(this.rafId);
+            this.rafId = null;
+          }
+        });
+        this.canvas.addEventListener('webglcontextrestored', () => {
+          if (this.setupGL()) {
+            this.resize();
+            if (!prefersReducedMotion && this.isVisible) this.startLoop();
+            else this.render(10.0, 1.0);
+          }
+        });
+      }
+
+      resize() {
+        const rect = this.container.getBoundingClientRect();
+        const width = Math.max(1, Math.floor(rect.width));
+        const height = Math.max(1, Math.floor(rect.height));
+        const dpr = Math.min(window.devicePixelRatio || 1, width < 768 ? 1.4 : 1.75);
+
+        this.dpr = dpr;
+        this.canvas.width = Math.floor(width * dpr);
+        this.canvas.height = Math.floor(height * dpr);
+        this.activeCount = width < 640 ? Math.min(this.totalCount, 9000) : this.totalCount;
+
+        if (this.gl) {
+          this.gl.viewport(0, 0, this.canvas.width, this.canvas.height);
+        }
+        if (prefersReducedMotion) this.render(10.0, 1.0);
+      }
+
+      render(elapsed, introProgress) {
+        const gl = this.gl;
+        if (!gl || !this.rayProgram || !this.particleProgram) return;
+
+        this.mouse.x += (this.mouse.targetX - this.mouse.x) * 0.12;
+        this.mouse.y += (this.mouse.targetY - this.mouse.y) * 0.12;
+        this.mouse.active += (this.mouse.targetActive - this.mouse.active) * 0.08;
+
+        const c = this.config;
+        const w = this.canvas.width;
+        const h = this.canvas.height;
+        const angleRad = (c.angle * Math.PI) / 180;
+
+        gl.clearColor(0, 0, 0, 0);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+        gl.enable(gl.BLEND);
+        gl.blendFunc(gl.ONE, gl.ONE);
+
+        /* Pass 1: Volumetric Light Rays */
+        gl.useProgram(this.rayProgram);
+        if (this.rayPosLoc >= 0) {
+          gl.bindBuffer(gl.ARRAY_BUFFER, this.quadBuffer);
+          gl.enableVertexAttribArray(this.rayPosLoc);
+          gl.vertexAttribPointer(this.rayPosLoc, 2, gl.FLOAT, false, 0, 0);
+        }
+
+        const ru = this.rayUniforms;
+        gl.uniform1f(ru.uTime, elapsed);
+        gl.uniform2f(ru.uResolution, w, h);
+        gl.uniform3fv(ru.uColor, this.colorVec);
+        gl.uniform1f(ru.uOriginX, c.originX);
+        gl.uniform1f(ru.uAngle, angleRad);
+        gl.uniform1f(ru.uSpread, c.spread);
+        gl.uniform1f(ru.uRayCount, c.rayCount);
+        gl.uniform1f(ru.uLength, c.length);
+        gl.uniform1f(ru.uIntensity, c.intensity);
+        gl.uniform1f(ru.uIntro, introProgress);
+        gl.uniform2f(ru.uMouse, this.mouse.x, this.mouse.y);
+        gl.uniform1f(ru.uMouseActive, this.mouse.active);
+        gl.uniform1f(ru.uHoverRadius, c.hoverRadius);
+        gl.uniform1f(ru.uRippleStrength, c.rippleStrength);
+        gl.uniform1f(ru.uRippleSpeed, c.rippleSpeed);
+        gl.uniform2f(ru.uClickOrigin, this.clickPulse.x, this.clickPulse.y);
+        gl.uniform1f(ru.uClickTime, this.clickPulse.time);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+
+        /* Pass 2: Shimmering Particles */
+        gl.useProgram(this.particleProgram);
+        Object.keys(this.buffers).forEach(name => {
+          const loc = this.particleAttrLocs[name];
+          if (loc >= 0) {
+            gl.bindBuffer(gl.ARRAY_BUFFER, this.buffers[name]);
+            gl.enableVertexAttribArray(loc);
+            gl.vertexAttribPointer(loc, 1, gl.FLOAT, false, 0, 0);
+          }
+        });
+
+        const pu = this.particleUniforms;
+        gl.uniform1f(pu.uTime, elapsed);
+        gl.uniform2f(pu.uResolution, w, h);
+        gl.uniform1f(pu.uDpr, this.dpr);
+        gl.uniform1f(pu.uOriginX, c.originX);
+        gl.uniform1f(pu.uAngle, angleRad);
+        gl.uniform1f(pu.uSpread, c.spread);
+        gl.uniform1f(pu.uRayCount, c.rayCount);
+        gl.uniform1f(pu.uLength, c.length);
+        gl.uniform1f(pu.uSpeed, c.speed);
+        gl.uniform1f(pu.uSparkle, c.sparkle);
+        gl.uniform1f(pu.uParticleSize, c.particleSize);
+        gl.uniform1f(pu.uIntensity, c.intensity);
+        gl.uniform1f(pu.uIntro, introProgress);
+        gl.uniform2f(pu.uMouse, this.mouse.x, this.mouse.y);
+        gl.uniform1f(pu.uMouseActive, this.mouse.active);
+        gl.uniform1f(pu.uHoverRadius, c.hoverRadius);
+        gl.uniform1f(pu.uRippleStrength, c.rippleStrength);
+        gl.uniform1f(pu.uRippleSpeed, c.rippleSpeed);
+        gl.uniform2f(pu.uClickOrigin, this.clickPulse.x, this.clickPulse.y);
+        gl.uniform1f(pu.uClickTime, this.clickPulse.time);
+        gl.uniform3fv(pu.uColor, this.colorVec);
+        gl.uniform3fv(pu.uParticleColor, this.particleColorVec);
+
+        gl.drawArrays(gl.POINTS, 0, this.activeCount);
+      }
+
+      startLoop() {
+        if (this.rafId || this.isDestroyed) return;
+        const tick = () => {
+          if (this.isDestroyed || !this.isVisible) {
+            this.rafId = null;
+            return;
+          }
+          const elapsed = (performance.now() - this.startTime) * 0.001;
+          const introRaw = this.config.intro
+            ? Math.min(1.0, elapsed / Math.max(0.2, this.config.introDuration))
+            : 1.0;
+          const introEased = 1.0 - Math.pow(1.0 - introRaw, 3.0);
+
+          this.render(elapsed, introEased);
+          this.rafId = requestAnimationFrame(tick);
+        };
+        this.rafId = requestAnimationFrame(tick);
+      }
+    }
+
+    function initParticleRays() {
+      const canvas = document.getElementById('particle-rays-canvas');
+      const container = document.getElementById('particle-rays-container');
+      if (!canvas || !container) return;
+      window.__particleRays = new ParticleRays(canvas, container, PARTICLE_RAYS_CONFIG);
+    }
+
+    /* -------------------------------------------------------------------
+       1. HERO MOTION VIDEO (Fade in 0.8s once first frame is ready)
+          Disabled cleanly under prefers-reduced-motion
+    ------------------------------------------------------------------- */
+    function initHeroVideo() {
+      const video = document.getElementById('hero-glow-video');
+      if (!video) return;
+      if (prefersReducedMotion) {
+        video.removeAttribute('autoplay');
+        video.pause();
+        return;
+      }
+
+      const markReady = () => {
+        if (!video.classList.contains('is-ready')) {
+          video.classList.add('is-ready');
+        }
+      };
+
+      video.addEventListener('loadeddata', markReady, { once: true });
+      video.addEventListener('canplay', markReady, { once: true });
+      video.addEventListener('playing', markReady, { once: true });
+      video.addEventListener('error', () => {
+        video.style.display = 'none';
+      });
+
+      const playPromise = video.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch(() => {
+          // Silently retain crisp static glow plate if autoplay is blocked
+        });
+      }
+    }
+
+    /* -------------------------------------------------------------------
+       2. CHOREOGRAPHED 1.9s WEB ANIMATIONS ENTRANCE
+    ------------------------------------------------------------------- */
+    function initHeroEntrance() {
+      if (prefersReducedMotion || !Element.prototype.animate) return;
+
+      const navItems = ['#anim-nav-logo', '#anim-nav-links', '#anim-nav-cta']
+        .map(s => document.querySelector(s))
+        .filter(Boolean);
+      const badge = document.getElementById('anim-badge');
+      const line1 = document.querySelector('.anim-headline-1');
+      const line2 = document.querySelector('.anim-headline-2');
+      const subline = document.getElementById('anim-subline');
+      const btn1 = document.getElementById('anim-btn-1');
+      const btn2 = document.getElementById('anim-btn-2');
+      const strip = document.getElementById('anim-status-strip');
+
+      const easeOut = 'cubic-bezier(0.16, 1, 0.3, 1)';
+
+      // Nav gently fades in
+      navItems.forEach((el, idx) => {
+        el.animate([
+          { opacity: 0, transform: 'translateY(-6px)' },
+          { opacity: 1, transform: 'translateY(0)' }
+        ], { duration: 560, delay: 40 + idx * 70, easing: easeOut, fill: 'backwards' });
+      });
+
+      // Badge opens outward from center
+      if (badge) {
+        badge.animate([
+          { opacity: 0, clipPath: 'inset(0 50% 0 50% round 999px)' },
+          { opacity: 1, clipPath: 'inset(0 0% 0 0% round 999px)' }
+        ], { duration: 640, delay: 200, easing: easeOut, fill: 'backwards' });
+      }
+
+      // Headline wipes cleanly up out of clip wrappers
+      if (line1) {
+        line1.animate([
+          { transform: 'translateY(115%)', opacity: 0 },
+          { transform: 'translateY(0%)', opacity: 1 }
+        ], { duration: 760, delay: 360, easing: easeOut, fill: 'backwards' });
+      }
+      if (line2) {
+        line2.animate([
+          { transform: 'translateY(115%)', opacity: 0 },
+          { transform: 'translateY(0%)', opacity: 1 }
+        ], { duration: 780, delay: 480, easing: easeOut, fill: 'backwards' });
+      }
+
+      // Subline, then buttons rise smoothly
+      if (subline) {
+        subline.animate([
+          { opacity: 0, transform: 'translateY(16px)' },
+          { opacity: 1, transform: 'translateY(0)' }
+        ], { duration: 640, delay: 780, easing: easeOut, fill: 'backwards' });
+      }
+      if (btn1) {
+        btn1.animate([
+          { opacity: 0, transform: 'translateY(18px)' },
+          { opacity: 1, transform: 'translateY(0)' }
+        ], { duration: 620, delay: 980, easing: easeOut, fill: 'backwards' });
+      }
+      if (btn2) {
+        btn2.animate([
+          { opacity: 0, transform: 'translateY(18px)' },
+          { opacity: 1, transform: 'translateY(0)' }
+        ], { duration: 620, delay: 1120, easing: easeOut, fill: 'backwards' });
+      }
+      if (strip) {
+        strip.animate([
+          { opacity: 0, transform: 'translate(-50%, 8px)' },
+          { opacity: 1, transform: 'translate(-50%, 0)' }
+        ], { duration: 600, delay: 1280, easing: easeOut, fill: 'backwards' });
+      }
+    }
+
+    /* -------------------------------------------------------------------
+       3. SCROLL PROGRESS HAIRLINE, GLASS NAV & ACTIVE LINK HIGHLIGHT
+    ------------------------------------------------------------------- */
+    function initScrollUI() {
+      const progress = document.getElementById('scroll-progress');
+      const nav = document.getElementById('site-nav');
+      const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+      const sections = navLinks
+        .map(link => document.querySelector(link.getAttribute('href')))
+        .filter(Boolean);
+
+      let ticking = false;
+      const update = () => {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        if (progress) {
+          progress.style.width = `${Math.min(100, Math.max(0, (scrollTop / docHeight) * 100))}%`;
+        }
+        if (nav) {
+          nav.classList.toggle('is-scrolled', scrollTop > 28);
+        }
+
+        // Highlight active section in desktop nav
+        let currentId = 'start';
+        const marker = scrollTop + 180;
+        sections.forEach(sec => {
+          if (sec.offsetTop <= marker) currentId = sec.id;
+        });
+        navLinks.forEach(link => {
+          link.classList.toggle('is-active', link.getAttribute('href') === `#${currentId}`);
+        });
+
+        ticking = false;
+      };
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          requestAnimationFrame(update);
+        }
+      }, { passive: true });
+      update();
+    }
+
+    /* -------------------------------------------------------------------
+       4. CURSOR-TRACKED EMBER SPOTLIGHT ON CARDS (Desktop pointers)
+    ------------------------------------------------------------------- */
+    function initCardSpotlights() {
+      if (window.matchMedia && !window.matchMedia('(hover: hover)').matches) return;
+      document.querySelectorAll('[data-spotlight]').forEach(card => {
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        }, { passive: true });
+      });
+    }
+
+    /* -------------------------------------------------------------------
+       5. INTERSECTION OBSERVER SCROLL REVEALS (with safe fallback)
+    ------------------------------------------------------------------- */
+    function initScrollReveals() {
+      const els = Array.from(document.querySelectorAll('.reveal'));
+      if (!els.length) return;
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        els.forEach(el => el.classList.add('is-visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+
+      els.forEach(el => observer.observe(el));
+
+      // Failsafe so no section ever remains invisible
+      setTimeout(() => {
+        els.forEach(el => {
+          if (!el.classList.contains('is-visible')) {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 1.15) {
+              el.classList.add('is-visible');
+            }
+          }
+        });
+      }, 1500);
+    }
+
+    /* -------------------------------------------------------------------
+       6. LIVE CLINIC OPEN / CLOSED STATUS (IST Srinagar Time)
+    ------------------------------------------------------------------- */
+    function initLiveClinicStatus() {
+      const dot = document.getElementById('live-status-dot');
+      const text = document.getElementById('live-status-text');
+      if (!dot || !text) return;
+
+      const ist = getISTNow();
+      const mins = ist.totalMinutes;
+      const day = ist.weekday;
+
+      if (day !== 0 && mins >= (9 * 60 + 30) && mins < (20 * 60)) {
+        dot.classList.add('is-open');
+        text.textContent = 'Open Now · Until 8:00 PM IST';
+      } else if (day === 0) {
+        dot.classList.remove('is-open');
+        text.textContent = 'Closed Sunday · Opens Mon 9:30 AM';
+      } else {
+        dot.classList.remove('is-open');
+        text.textContent = 'Closed Now · Opens 9:30 AM IST';
+      }
+    }
+
+    /* -------------------------------------------------------------------
+       7. MOBILE GLASS DROPDOWN MENU (Outside click + Escape support)
+    ------------------------------------------------------------------- */
+    function initMobileMenu() {
+      const btn = document.getElementById('mobile-burger-btn');
+      const menu = document.getElementById('mobile-menu');
+      const openIcon = document.getElementById('burger-icon-open');
+      const closeIcon = document.getElementById('burger-icon-close');
+      if (!btn || !menu) return;
+
+      const setOpen = (isOpen) => {
+        menu.classList.toggle('is-open', isOpen);
+        btn.setAttribute('aria-expanded', String(isOpen));
+        btn.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        if (openIcon && closeIcon) {
+          openIcon.classList.toggle('hidden', isOpen);
+          closeIcon.classList.toggle('hidden', !isOpen);
+        }
+      };
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        setOpen(!menu.classList.contains('is-open'));
+      });
+
+      menu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => setOpen(false));
+      });
+
+      document.addEventListener('click', (e) => {
+        if (menu.classList.contains('is-open') && !menu.contains(e.target) && !btn.contains(e.target)) {
+          setOpen(false);
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && menu.classList.contains('is-open')) {
+          setOpen(false);
+          btn.focus();
+        }
+      });
+    }
+
+    /* -------------------------------------------------------------------
+       8. INTERACTIVE TREATMENT CARDS (Click + Keyboard Enter/Space)
+    ------------------------------------------------------------------- */
+    function initTreatmentCards() {
+      document.querySelectorAll('[data-select-treatment]').forEach(card => {
+        const treatment = card.getAttribute('data-select-treatment');
+        const trigger = () => selectTreatmentAndScroll(treatment);
+        card.addEventListener('click', trigger);
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            trigger();
+          }
+        });
+      });
+    }
+
+    /* -------------------------------------------------------------------
+       9. FAQ ACCORDION (Smooth CSS grid height + ARIA)
+    ------------------------------------------------------------------- */
+    function initFaqAccordion() {
+      const items = Array.from(document.querySelectorAll('.faq-item'));
+      items.forEach(item => {
+        const toggle = item.querySelector('.faq-toggle');
+        if (!toggle) return;
+        toggle.addEventListener('click', () => {
+          const isOpen = item.getAttribute('data-open') === 'true';
+          items.forEach(other => {
+            other.setAttribute('data-open', 'false');
+            const otherBtn = other.querySelector('.faq-toggle');
+            if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.setAttribute('data-open', 'true');
+            toggle.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+    }
+
+    /* -------------------------------------------------------------------
+       10. TOAST & SAFE CLIPBOARD COPY (execCommand fallback)
+    ------------------------------------------------------------------- */
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const text = document.getElementById('toast-message');
+      if (!container || !text) return;
+
+      text.textContent = message;
+      container.classList.add('is-visible');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        container.classList.remove('is-visible');
+      }, 2800);
+    }
+
+    function copyBookingDetails() {
+      if (!bookingState.formattedMessage) return;
+      const textarea = document.createElement('textarea');
+      textarea.value = bookingState.formattedMessage;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      textarea.setSelectionRange(0, textarea.value.length);
+
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (e) {
+        copied = false;
+      }
+      document.body.removeChild(textarea);
+      showToast(copied ? 'Booking summary copied' : 'Select and copy via WhatsApp');
+    }
+
+    /* -------------------------------------------------------------------
+       11. 3-STEP BOOKING ENGINE (IST-aware slots · Dispatches to 9596636485)
+    ------------------------------------------------------------------- */
+    function initBookingDates() {
+      const strip = document.getElementById('date-strip');
+      if (!strip) return;
+      strip.innerHTML = '';
+
+      const ist = getISTNow();
+      const baseDate = new Date(Date.UTC(ist.year, ist.month, ist.day));
+      const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+      // If it's after 6:45 PM IST, start from tomorrow since final slot is 7:00 PM
+      const startOffset = (ist.weekday === 0 || ist.totalMinutes >= 1125) ? 1 : 0;
+      let added = 0;
+      let offset = startOffset;
+
+      while (added < 12 && offset < 24) {
+        const d = new Date(baseDate.getTime() + offset * 86400000);
+        const dayIdx = d.getUTCDay();
+        if (dayIdx !== 0) { // Skip Sundays
+          const dayShort = dayNames[dayIdx];
+          const num = d.getUTCDate();
+          const monthShort = monthNames[d.getUTCMonth()];
+          const year = d.getUTCFullYear();
+          const label = `${dayShort}, ${num} ${monthShort} ${year}`;
+          const iso = `${year}-${String(d.getUTCMonth() + 1).padStart(2, '0')}-${String(num).padStart(2, '0')}`;
+          const isToday = offset === 0;
+
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'date-btn glass-option' + (added === 0 ? ' is-selected' : '');
+          btn.setAttribute('data-date-label', label);
+          btn.setAttribute('data-date-iso', iso);
+          btn.setAttribute('data-is-today', String(isToday));
+          btn.setAttribute('aria-pressed', String(added === 0));
+
+          const daySpan = document.createElement('span');
+          daySpan.className = 'date-day';
+          daySpan.textContent = isToday ? 'Today' : dayShort;
+
+          const numSpan = document.createElement('span');
+          numSpan.className = 'date-num';
+          numSpan.textContent = String(num);
+
+          const monthSpan = document.createElement('span');
+          monthSpan.className = 'date-month';
+          monthSpan.textContent = monthShort;
+
+          btn.appendChild(daySpan);
+          btn.appendChild(numSpan);
+          btn.appendChild(monthSpan);
+
+          btn.addEventListener('click', () => {
+            strip.querySelectorAll('.date-btn').forEach(b => {
+              b.classList.remove('is-selected');
+              b.setAttribute('aria-pressed', 'false');
+            });
+            btn.classList.add('is-selected');
+            btn.setAttribute('aria-pressed', 'true');
+            bookingState.dateLabel = label;
+            bookingState.dateIso = iso;
+            bookingState.isTodaySelected = isToday;
+            syncAvailableTimeSlots();
+            updateLiveSummary();
+          });
+
+          strip.appendChild(btn);
+
+          if (added === 0) {
+            bookingState.dateLabel = label;
+            bookingState.dateIso = iso;
+            bookingState.isTodaySelected = isToday;
+          }
+          added++;
+        }
+        offset++;
+      }
+
+      syncAvailableTimeSlots();
+    }
+
+    /* Disable past slots automatically when Today is selected */
+    function syncAvailableTimeSlots() {
+      const ist = getISTNow();
+      const note = document.getElementById('slot-availability-note');
+      const timeBtns = Array.from(document.querySelectorAll('.time-btn'));
+      let disabledCount = 0;
+      let selectedIsDisabled = false;
+      let firstAvailable = null;
+
+      timeBtns.forEach(btn => {
+        const slotMinutes = parseInt(btn.getAttribute('data-minutes') || '0', 10);
+        const shouldDisable = bookingState.isTodaySelected && slotMinutes <= (ist.totalMinutes + 20);
+        btn.disabled = shouldDisable;
+        if (shouldDisable) {
+          disabledCount++;
+          if (btn.classList.contains('is-selected')) {
+            selectedIsDisabled = true;
+            btn.classList.remove('is-selected');
+            btn.setAttribute('aria-pressed', 'false');
+          }
+        } else if (!firstAvailable) {
+          firstAvailable = btn;
+        }
+      });
+
+      if (selectedIsDisabled && firstAvailable) {
+        firstAvailable.classList.add('is-selected');
+        firstAvailable.setAttribute('aria-pressed', 'true');
+        bookingState.time = firstAvailable.getAttribute('data-time');
+      }
+
+      if (note) {
+        if (bookingState.isTodaySelected && disabledCount > 0) {
+          note.textContent = 'Earlier slots for today have already passed and are disabled.';
+        } else {
+          note.textContent = '';
+        }
+      }
+    }
+
+    function initBookingControls() {
+      // Treatment buttons
+      document.querySelectorAll('.treatment-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.treatment-btn').forEach(b => {
+            b.classList.remove('is-selected');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('is-selected');
+          btn.setAttribute('aria-pressed', 'true');
+          bookingState.treatment = btn.getAttribute('data-treatment');
+          updateLiveSummary();
+        });
+      });
+
+      // Visit classification buttons
+      document.querySelectorAll('.visit-type-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.visit-type-btn').forEach(b => {
+            b.classList.remove('is-selected');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('is-selected');
+          btn.setAttribute('aria-pressed', 'true');
+          bookingState.visitType = btn.getAttribute('data-visittype');
+          updateLiveSummary();
+        });
+      });
+
+      // Time slot buttons
+      document.querySelectorAll('.time-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (btn.disabled) return;
+          document.querySelectorAll('.time-btn').forEach(b => {
+            b.classList.remove('is-selected');
+            b.setAttribute('aria-pressed', 'false');
+          });
+          btn.classList.add('is-selected');
+          btn.setAttribute('aria-pressed', 'true');
+          bookingState.time = btn.getAttribute('data-time');
+          updateLiveSummary();
+        });
+      });
+
+      // Clear validation error on input
+      ['patient-name', 'patient-phone', 'patient-age'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener('input', () => {
+            const errBox = document.getElementById('form-error');
+            if (errBox && !errBox.classList.contains('hidden')) {
+              errBox.classList.add('hidden');
+            }
+          });
+        }
+      });
+
+      // Submit handler — builds appointment dossier & WhatsApp dispatch link
+      const form = document.getElementById('booking-form');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const nameInput = document.getElementById('patient-name');
+          const phoneInput = document.getElementById('patient-phone');
+          const ageInput = document.getElementById('patient-age');
+          const notesInput = document.getElementById('patient-notes');
+          const errBox = document.getElementById('form-error');
+          const errText = document.getElementById('form-error-text');
+
+          const name = (nameInput.value || '').trim();
+          const rawPhone = (phoneInput.value || '').trim();
+          const digits = rawPhone.replace(/\D/g, '');
+          const normalizedDigits = digits.length === 12 && digits.startsWith('91')
+            ? digits.slice(2)
+            : (digits.length === 11 && digits.startsWith('0') ? digits.slice(1) : digits);
+          const age = (ageInput.value || '').trim();
+          const notes = (notesInput.value || '').trim();
+
+          if (name.length < 2) {
+            errText.textContent = 'Please enter the patient’s full name.';
+            errBox.classList.remove('hidden');
+            nameInput.focus();
+            return;
+          }
+          if (normalizedDigits.length !== 10) {
+            errText.textContent = 'Please enter a valid 10-digit mobile number.';
+            errBox.classList.remove('hidden');
+            phoneInput.focus();
+            return;
+          }
+          if (age !== '') {
+            const parsedAge = parseInt(age, 10);
+            if (isNaN(parsedAge) || parsedAge < 4 || parsedAge > 105) {
+              errText.textContent = 'Please enter an age between 4 and 105, or leave it blank.';
+              errBox.classList.remove('hidden');
+              ageInput.focus();
+              return;
+            }
+          }
+
+          errBox.classList.add('hidden');
+
+          const refId = `BH-${Math.floor(1000 + Math.random() * 9000)}`;
+          bookingState.name = name;
+          bookingState.phone = `+91 ${normalizedDigits.slice(0, 5)} ${normalizedDigits.slice(5)}`;
+          bookingState.age = age;
+          bookingState.notes = notes;
+          bookingState.refId = refId;
+
+          const lines = [
+            `*Appointment Request — ${CLINIC_CONFIG.clinicName}*`,
+            `Ref: #${refId}`,
+            `Doctor: ${CLINIC_CONFIG.doctorName} (MDS Orthodontist)`,
+            ``,
+            `• *Patient:* ${name}`,
+            `• *Mobile:* ${bookingState.phone}`
+          ];
+          if (age) lines.push(`• *Age:* ${age} years`);
+          lines.push(
+            `• *Treatment:* ${bookingState.treatment}`,
+            `• *Visit Type:* ${bookingState.visitType}`,
+            `• *Date:* ${bookingState.dateLabel}`,
+            `• *Preferred Time:* ${bookingState.time}`
+          );
+          if (notes) lines.push(`• *Notes:* ${notes}`);
+          lines.push(``, `Kindly confirm availability. Thank you!`);
+
+          const message = lines.join('\n');
+          bookingState.formattedMessage = message;
+
+          // Safely populate confirmation dossier using textContent
+          document.getElementById('confirm-ref').textContent = `#${refId}`;
+          document.getElementById('ticket-name').textContent = name;
+          document.getElementById('ticket-phone').textContent = bookingState.phone + (age ? ` · Age ${age}` : '');
+          document.getElementById('ticket-treatment').textContent = bookingState.treatment;
+          document.getElementById('ticket-visittype').textContent = bookingState.visitType;
+          document.getElementById('ticket-datetime').textContent = `${bookingState.dateLabel} · ${bookingState.time}`;
+
+          const waBtn = document.getElementById('whatsapp-dispatch-btn');
+          waBtn.href = `https://wa.me/${CLINIC_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+          document.getElementById('booking-form').classList.add('hidden');
+          document.getElementById('booking-stepper').classList.add('hidden');
+          document.getElementById('booking-confirmed').classList.remove('hidden');
+
+          showToast('Appointment dossier ready for WhatsApp');
+
+          const bookingSec = document.getElementById('booking');
+          if (bookingSec) {
+            bookingSec.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+          }
+        });
+      }
+    }
+
+    function goToStep(stepNum) {
+      bookingState.step = stepNum;
+
+      // Ensure form is visible if user navigates back after confirmation
+      document.getElementById('booking-form').classList.remove('hidden');
+      document.getElementById('booking-stepper').classList.remove('hidden');
+      document.getElementById('booking-confirmed').classList.add('hidden');
+
+      [1, 2, 3].forEach(n => {
+        const panel = document.getElementById(`step-${n}`);
+        if (panel) panel.classList.toggle('hidden', n !== stepNum);
+      });
+
+      document.querySelectorAll('.step-indicator').forEach(el => {
+        const s = parseInt(el.getAttribute('data-step'), 10);
+        el.classList.toggle('is-active', s <= stepNum);
+      });
+
+      const bar = document.getElementById('stepper-progress');
+      if (bar) {
+        bar.style.width = stepNum === 1 ? '33.33%' : stepNum === 2 ? '66.66%' : '100%';
+      }
+
+      if (stepNum === 2) syncAvailableTimeSlots();
+    }
+
+    function selectTreatmentAndScroll(treatmentName) {
+      bookingState.treatment = treatmentName;
+      document.querySelectorAll('.treatment-btn').forEach(btn => {
+        const isMatch = btn.getAttribute('data-treatment') === treatmentName;
+        btn.classList.toggle('is-selected', isMatch);
+        btn.setAttribute('aria-pressed', String(isMatch));
+      });
+      updateLiveSummary();
+      goToStep(2);
+
+      const bookingSec = document.getElementById('booking');
+      if (bookingSec) {
+        bookingSec.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
+      }
+      showToast(`Selected: ${treatmentName}`);
+    }
+
+    function updateLiveSummary() {
+      const tEl = document.getElementById('summary-treatment');
+      const vEl = document.getElementById('summary-visittype');
+      const dEl = document.getElementById('summary-date');
+      const timeEl = document.getElementById('summary-time');
+
+      if (tEl) tEl.textContent = bookingState.treatment;
+      if (vEl) vEl.textContent = bookingState.visitType;
+      if (dEl) dEl.textContent = bookingState.dateLabel || 'Selecting date...';
+      if (timeEl) timeEl.textContent = bookingState.time;
+    }
+
+    function resetBooking() {
+      const form = document.getElementById('booking-form');
+      if (form) form.reset();
+      document.getElementById('form-error').classList.add('hidden');
+      initBookingDates();
+      goToStep(1);
+      updateLiveSummary();
+      showToast('Ready for a new booking');
+    }
+  </script>
+</body>
+</html>
